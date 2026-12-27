@@ -1,0 +1,6 @@
+{
+  "url": "https://catalogs.mast.stsci.edu/api/v0.1/panstarrs/dr2/stack.csv?ra=92.0568070749922&dec=0.6956591794351316&radius=0.0042&columns=%5BobjID%2CraStack%2CdecStack%2CprimaryDetection%2CbestDetection%2CnDetections%2CgPSFMag%2CrPSFMag%2CiPSFMag%5D",
+  "bytes": 398,
+  "sha256": "0f5cd73a104ec581fa6123b14e473a834ab24ef9e61037a1446e87b7adfeba23",
+  "retrieved": "2026-12-27 20:28:06 UTC"
+}

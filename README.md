@@ -12,6 +12,10 @@ One faint star lost about a third of its red light in a Palomar exposure. Three 
 
 [Watch the field in 15 seconds](https://kapersky1337.github.io/which-star-blinked/which-star-dimmed.mp4). The star map uses Gaia DR3 coordinates with stylized marker sizes. The curves show the same 20-minute bins as the interactive. Crosses indicate the [positive difference centroids](research/december/verify/fixed.csv) in the wider measurement. The map is a diagram. The time series is measured. No sound.
 
+## Have a test exposure?
+
+[Check your field](https://kapersky1337.github.io/which-star-blinked/check.html) reads plate-solved FITS images on your own device and exports differential measurements. Start with the five Palomar exposures or choose your own. Review [technical limits and tests](web/quick/) and the [three-star comparison check](research/comparisons/). All three red dips survive against each reference separately. Make sure the comparison stars are steady on the night.
+
 ## Help test the prediction
 
 The provisional center is **January 3, 2027 at 15:56 UTC**. The most useful continuous coverage is roughly 10:25 to 21:25 UTC. The minimum search alone spans about 13:55 to 17:55 UTC. These are planning margins. The center could shift.

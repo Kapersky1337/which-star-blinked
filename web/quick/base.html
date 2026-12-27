@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="Zeel Patel">
+<meta name="description" content="Test local FITS exposures of TIC 232274475 before a run. Check the bright neighbor and two comparisons. Nothing is uploaded.">
+<link rel="canonical" href="https://kapersky1337.github.io/which-star-blinked/check.html">
+<meta name="theme-color" content="#0a0e16">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; font-src data:; img-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<title>Check your field · Zeel Patel</title>
+<link rel="icon" href="star.svg">
+<style>__STYLE__</style>
+</head>
+<body class="bg-[#0a0e16] text-[#f5f3ee] font-[DM] antialiased selection:bg-[#d7eea4] selection:text-black">
+<main class="mx-auto max-w-5xl px-4 sm:px-9 pb-14 [&_a]:underline [&_a]:underline-offset-4 [&_button]:cursor-pointer [&_button:focus-visible]:outline-2 [&_button:focus-visible]:outline-offset-4 [&_button:focus-visible]:outline-[#d0f697]">
+<header class="flex justify-between items-center py-5 sm:py-6 border-b border-white/20 text-[11px] sm:text-xs font-medium tracking-wider uppercase"><a href="index.html">Which star blinked?</a><a href="index.html#observe" class="text-[#d5f59e]">Observe Jan 3 ↗</a></header>
+<div class="pt-6 sm:pt-9">
+<p class="text-[#b7c5d6] text-xs sm:text-sm">Zeel Patel &nbsp; / &nbsp; TIC 232274475 &nbsp; / &nbsp; Field test</p>
+<h1 class="font-[IS] mt-3 text-[clamp(3.1rem,8vw,5.4rem)] leading-[1.04] tracking-[-.035em]">Check your <i class="text-[#d5f59e]">field.</i></h1>
+<p class="text-base sm:text-lg mt-3 text-[#c0c9d6] max-w-[700px]">Does a long exposure clip the bright neighbor? Can you measure the faint star against both comparisons? Try a calibrated, plate-solved FITS image before the run.</p>
+</div>
+<div class="mt-6 flex items-center gap-x-5 gap-y-4 flex-wrap">
+<input type="file" class="hidden" multiple id="files" accept=".fit,.fits,.fts">
+<button type="button" class="bg-[#d5f59e] font-semibold text-[#0a0e16] rounded py-3 px-5 hover:bg-[#e2ffbb]" id="open">Open FITS files</button>
+<button type="button" class="text-sm underline underline-offset-4" id="demo">Load Palomar example</button>
+<a class="text-sm" href="#method">File requirements</a></div>
+<p class="text-sm text-[#b1bece] mt-3">Local processing only. Images stay on this device. Up to 500 frames at 128 MiB each.</p>
+<noscript>This tool needs JavaScript to process the images.</noscript>
+<div role="status" id="progress" class="mt-4 text-[#ffcb9f] text-sm [overflow-wrap:anywhere]"></div>
+<section id="panel" class="mt-6 border-t pt-5 border-white/20">
+<div class="flex flex-wrap gap-4 justify-between items-center">
+<h2 class="text-xl font-medium" id="source">Palomar example</h2>
+<div class="flex gap-3 text-sm items-center">
+<label for="radius">Aperture radius</label>
+<select id="radius" class="rounded px-3 py-2 bg-[#1c283a] border border-white/25 text-white"><option value="3">3 px</option><option value="4" selected>4 px</option><option value="5">5 px</option><option value="6">6 px</option></select></div></div>
+<div class="flex flex-wrap items-center gap-3 mt-4 text-sm">
+<button id="prev" type="button" aria-label="Previous frame" class="size-9 rounded border border-white/25 hover:bg-white/10 disabled:opacity-50">←</button>
+<span id="number" class="tabular-nums"></span>
+<button id="next" type="button" aria-label="Next frame" class="size-9 rounded border border-white/25 hover:bg-white/10 disabled:opacity-50">→</button>
+<span id="stamp" class="text-[#bdc9d9] tabular-nums"></span></div>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-3 sm:gap-5 mt-4" id="stars"></div>
+<p class="text-sm mt-3 text-[#b4c1d4]">Rings mark the aperture. Each cutout has its own brightness scale. Check that the rings are centered. The sky estimate uses a ring from 8 to 12 pixels.</p>
+<p id="advice" class="mt-5 text-[#ffcb9f] leading-relaxed" aria-live="polite"></p>
+<div id="numbers" class="mt-5 pt-4 border-t border-white/20 grid gap-4 sm:grid-cols-3 text-sm tabular-nums"></div>
+<div class="mt-5 max-w-3xl" id="trend"></div>
+<div class="flex flex-wrap gap-5 items-center mt-6"><button type="button" class="text-sm rounded py-2 px-4 border border-white/30 hover:bg-white/10 font-medium" id="save">Save measurements</button><span id="note" class="text-sm text-[#bdc9d9]"></span></div>
+</section>
+<section class="mt-8 max-w-[740px] leading-relaxed text-[#c4cfdf] [&_a]:text-[#d5f59e] [&_strong]:text-white" id="method">
+<h2 class="text-4xl font-[IS] mb-4 text-white">Before the night</h2>
+<p><strong>Check exposure and focus.</strong> Use a calibrated, uncompressed 2D primary image with a celestial plate solution. Try TAN, TAN-SIP or TPV with RA first. Keep each star at least 15 pixels from the edge. Image extensions, cubes and raw camera files won’t work here. Check the <a href="guide.pdf">finder chart</a> against your field.</p>
+<p class="mt-4"><strong>Check the background.</strong> A faint neighbor lies 5.36″ northwest of A. A star about 9.6″ from C can affect its sky ring. Compare two radii and <a href="https://github.com/Kapersky1337/which-star-blinked/tree/main/research/comparisons">check C against D each night</a>. Mask nearby stars in your final reduction. If a star drifts off center, redo the plate solution. Measure B on short exposures and check your camera’s linear range.</p>
+<p class="mt-4"><strong>Get a reference.</strong> A single frame cannot establish a dip. Compare measurements through the same filter and radius to an ordinary night. A positive change in differential magnitude means the target faded relative to the comparisons. If every image falls in eclipse, the series median cannot recover the missing baseline. The chart groups frames by the selected filter. Empty filter names are grouped together.</p>
+<details class="mt-6"><summary class="text-white cursor-pointer">Photometry, timestamps and limits</summary>
+<p class="mt-3">This is a quick check of fixed positions. There is no recentering, image subtraction, uncertainty estimate or automatic rejection of clouds and cosmic rays. Positions from the <a href="targets.csv">Gaia DR3 field list</a> use epoch 2016. Check alignment, especially for very fine pixel scales.</p>
+<p class="mt-3">The aperture uses 16 × 16 subsamples per pixel. Flux is the sum after subtracting the median sky per pixel. The target magnitude is −2.5 log₁₀[A / √(C D)]. The comparison magnitude is −2.5 log₁₀(C / D). A second target estimate uses another radius. Invalid or clipped measurements have no derived magnitude. Unknown saturation limits are marked. An empty limit requires a manual check.</p>
+<p class="mt-3">UTC is assumed if TIMESYS is absent. DATE-AVG and MJD-AVG take precedence. Otherwise half the exposure is added to DATE-OBS, MJD-OBS, OBSMJD or OBSJD, assumed to mark the start. Verify the convention and the clock on your system. Other time scales and nonlocal reference positions stay blank. Frame order follows file selection. CSV downloads exclude file names, sky location and observer metadata.</p>
+<p class="mt-3">The example uses five measured red exposures from <a href="https://irsa.ipac.caltech.edu/Missions/ztf.html">ZTF at Palomar via NASA/IPAC IRSA</a>. The <a href="research/frames/sources.csv">first five entries in the source manifest</a> identify the frames. The cutouts use the image’s own detector orientation with row number increasing upwards.</p></details>
+<p class="mt-6 text-sm">Zeel Patel · Exploratory work with computational assistance. <a href="december.html">Read the December evidence</a>.</p>
+</section></main>
+<script type="application/json" id="sample">__JSON__</script>
+<script>__SCRIPT__</script>
+</body></html>
