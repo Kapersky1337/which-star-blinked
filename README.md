@@ -12,7 +12,7 @@ One faint star lost about a third of its red light in a Palomar exposure. Three 
 
 Three [infrared readings](research/wise/) stand out on the earlier clock. A [check of the original images](research/infrared/) finds less light at A in the same exposures. Two [SkyMapper nights](research/skymapper/) before TESS also show lower readings in both i and z. The evidence is sparse. The data include flagged observations and negative results. None of these results establishes the orbit or priority.
 
-[Can you hide a star?](https://kapersky1337.github.io/which-star-blinked/hide.html) Rotate a hypothetical source through the three Gaia scans. [Positions during the dips](research/motion/) show no unusual displacement, but the scans leave a poorly measured direction.
+[Can you hide a star?](https://kapersky1337.github.io/which-star-blinked/hide.html) Rotate a hypothetical source through the three Gaia scans. [Positions during the dips](research/motion/) show no unusual displacement, but the scans leave a poorly measured direction. [What color disappeared?](research/color/) Gaia flagged light from B in two of the three color comparisons. The remaining shift is smaller than the ordinary scatter.
 
 ## December 28 update
 

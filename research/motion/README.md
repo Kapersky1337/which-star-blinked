@@ -16,6 +16,8 @@ The TESS timing model predicts shallow minima at BJD TDB 2458483.80941343 plus i
 
 The outlier flag needs care. In the three visits, 9 of 9, 8 of 8 and 3 of 9 G detector readings carry bit 7 in the photometry processing field. [ESA’s flag definition](https://gea.esac.esa.int/archive/documentation/GDR4/Gaia_archive/chap_datamodel/sec_dm_photometry/ssec_dm_epoch_photometry.html) says these samples were excluded from the source mean but kept in the individual visit measurements. Dropping all flagged visits would remove all three and could erase genuine variability. In contrast, Gaia accepted all 26 corresponding finite astrometric-field measurements for its position solution. None of those three astrometry rows carries a blend or multiple-peak flag. Photometry and astrometry come from the same mission and their errors can be related.
 
+[The separate color check](../color/) finds the bright neighbor in Gaia’s crowding records for two of the three blue and red pairs. Those flags concern the color detectors. The remaining pair cannot establish a change in color.
+
 ## From motion to a test of blending
 
 Start at the center of light outside the dip. A source at angular vector **d** loses a fraction **f** of the *total* light. With a linear centroid, the remaining center moves by **−d f / (1 − f)**. The model predicts a signed shift along a scan at angle θ of −r cos(φ − θ) f / (1 − f), where φ is the direction east of north and r is the distance from the original photocenter. This is different from the separation between the two physical stars.
