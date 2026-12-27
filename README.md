@@ -6,6 +6,10 @@
 
 One faint star lost about a third of its red light in a Palomar exposure. Three red dips in the neighborhood of TIC 232274485 localize near **TIC 232274475**, a much fainter star 32 arcseconds southwest. The aim is to test whether the same star fades again at a predicted time. The suggested pairing of two dips in a possible eccentric binary remains unconfirmed.
 
+## December 28 update
+
+[Two dips. The same four pixels.](https://kapersky1337.github.io/which-star-blinked/december.html) The earlier clock placed both December events in an additional TESS sector. Both show up near the fainter star. Explore the effect of flagged frames and [reproduce the measurements](research/december/). The planned January TESS pointing misses this field.
+
 ## Help test the prediction
 
 The provisional center is **January 3, 2027 at 15:56 UTC**. The most useful continuous coverage is roughly 10:25 to 21:25 UTC. The minimum search alone spans about 13:55 to 17:55 UTC. These are planning margins. The center could shift.

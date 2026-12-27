@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="Zeel Patel">
+<meta name="description" content="A timing model points to two dips in December. Explore the TESS images and help test the next prediction on January 3, 2027.">
+<link rel="canonical" href="https://kapersky1337.github.io/which-star-blinked/december.html">
+<meta property="og:type" content="website"><meta property="og:url" content="https://kapersky1337.github.io/which-star-blinked/december.html">
+<meta property="og:title" content="Two dips. The same four pixels."><meta property="og:description" content="A timing model points to two dips in December. Explore the TESS images and help test the next prediction on January 3, 2027.">
+<meta property="og:image" content="https://kapersky1337.github.io/which-star-blinked/december.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Two dimming events in the same TESS pixels. Measurement by Zeel Patel.">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://kapersky1337.github.io/which-star-blinked/december.png">
+<meta name="theme-color" content="#0a0e16">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; font-src data:; form-action 'none'; base-uri 'none'">
+<title>Two dips. The same four pixels. · Zeel Patel</title>
+<style>__STYLE__</style>
+</head>
+<body class="bg-[#0a0e16] text-[#f5f3ee] font-[DM] antialiased selection:bg-[#d7eea4] selection:text-black">
+<main class="mx-auto max-w-5xl px-4 sm:px-9 pb-14 [&_a]:underline [&_a]:underline-offset-4 [&_button]:cursor-pointer [&_button:focus-visible]:outline-2 [&_button:focus-visible]:outline-offset-4 [&_button:focus-visible]:outline-[#d0f697]">
+<header class="flex justify-between items-center py-5 sm:py-6 border-b border-white/20 text-xs font-medium tracking-[.08em] uppercase"><a href="index.html">Which star blinked?</a><a href="index.html#observe" class="text-[#d5f59e]">Observe Jan 3 ↗</a></header>
+<div class="pt-7 sm:pt-10">
+<p class="text-[#adbdd4] text-xs sm:text-sm">Zeel Patel &nbsp; / &nbsp; December 28, 2026 &nbsp; / &nbsp; TESS Sector 111</p>
+<h1 class="mt-4 font-[IS] text-[clamp(3.1rem,8vw,5.7rem)] leading-[1.02] tracking-[-.027em] text-balance">Two dips. <i class="text-[#d5f59e]">The same four pixels.</i></h1>
+<p class="mt-5 max-w-[760px] text-lg sm:text-xl text-[#d1dbe8] leading-relaxed">A 20.16-day cycle pointed to dips on December 11 and 14. I checked a new set of NASA images. Both dips are there, and the same patch of sky gets darker each time.</p>
+<p class="mt-3 max-w-[720px] leading-relaxed text-[#b7c5d6]">The strongest loss is closer to faint star A than to bright star B, just 32 arcseconds away. TESS has moved on. On January 3, a ground telescope could catch the pair separately.</p>
+</div>
+<section class="mt-8 sm:mt-10">
+<h2 class="sr-only">Compare the two dips</h2>
+<label class="inline-flex gap-3 font-medium cursor-pointer items-center"><input type="checkbox" id="flagged" class="size-5 accent-[#d5f59e]">Include flagged exposures</label>
+<p id="result" aria-live="polite" class="mt-2 text-[#b6c6d9] text-sm mb-4 min-h-10 sm:min-h-5">Only frames with quality zero. The closest frame to the second prediction is flagged.</p>
+<div class="grid md:grid-cols-2 gap-8" id="filtered">__GOOD__</div>
+<div class="grid md:grid-cols-2 gap-8" id="kept" hidden>__ALL__</div>
+<p class="mt-5 text-sm text-[#c4cfdf] leading-relaxed max-w-3xl">Each dot is the median change in light in a 20-minute bin, measured in electrons per second. Down means fainter. The shaded band spans the central 3 hours and 22 minutes. In the maps, <strong class="text-[#d5f59e]">green shows lost light</strong> and <strong class="text-[#ffbc84]">orange shows a gain</strong>. The white square marks four pixels. The circles mark the projected star positions.</p>
+<p class="mt-3 text-sm flex gap-x-5 gap-y-2 flex-wrap text-[#d5f59e]"><a href="research/december/good.csv">Filtered points</a><a href="research/december/all.csv">All points</a><a href="research/december/systematics/maps.csv">Pixel values</a><a href="research/december/prf/two-dips.svg">Fit and uncertainty checks</a></p>
+</section>
+<section class="mt-8 sm:mt-10 border-y border-white/20 py-7">
+<p class="text-[#d5f59e] text-xs tracking-widest font-medium uppercase">Next deep dip &nbsp; / &nbsp; January 3, 2027</p>
+<h2 class="font-[IS] tracking-tight mt-2 text-[clamp(2.5rem,6vw,4.5rem)] leading-[1.06]">Can you watch at <i>15:56 UTC?</i></h2>
+<p class="mt-4 text-[#c4cfdf] max-w-[720px] leading-relaxed">That’s 9:26 pm in India. The time could shift. Aim for 13:55 to 17:55 UTC around the predicted minimum, or cover part of the wider 10:25 to 21:25 UTC run. A steady star would tell us something too.</p>
+<p class="mt-4 max-w-[720px] leading-relaxed">Measure TIC 232274475 (A, r ≈ 15.5) separately from TIC 232274485 (B). A red exposure every 2 to 5 minutes would help. Take shorter exposures for B.</p>
+<div class="mt-6 flex flex-wrap items-center gap-5 text-sm font-medium"><a class="inline-flex bg-[#d5f59e] text-[#0a0e16] py-3 px-4 rounded hover:bg-[#e3ffbc] focus-visible:outline-white" href="visibility.html">Check your sky ↗</a><a href="guide.pdf">Finder chart</a><a href="index.html#observe">Offer a time slot</a><a href="minimum.ics">Calendar</a></div>
+</section>
+<section class="py-7 max-w-[740px] text-[#c4cfdf] leading-relaxed [&_a]:text-[#d5f59e]">
+<h2 class="font-[IS] tracking-tight text-4xl text-white">What could fool us?</h2>
+<p class="mt-4"><strong class="text-white">A moving telescope.</strong> A bright star can spill light into a neighbor’s pixels. I allowed the brightness, pointing and blur at B to vary. Both dips still favored A. In tests with artificial dips the fit failed 12 times in 552 tries. A closer, unresolved star could still be responsible. <a href="https://github.com/Kapersky1337/which-star-blinked/tree/main/research/december/prf">Inspect the fits</a>.</p>
+<p class="mt-4"><strong class="text-white">A changing background.</strong> Across the 13 × 13 detector cutout, the outlined square lost the most light of all 144 possible two-by-two patches on both dates. After removing common background changes and flagged frames, none of 370 comparison windows showed as large a loss at that square. Keeping flagged frames lets background variations mimic even larger drops. Those windows overlap. The count gives no false-alarm probability. <a href="https://github.com/Kapersky1337/which-star-blinked/tree/main/research/december/systematics">Check all four reductions</a>.</p>
+<p class="mt-4"><strong class="text-white">The timing model.</strong> The <a href="https://github.com/Kapersky1337/which-star-blinked/blob/d81f26f/orbit.pdf">earlier clock</a> used TESS sectors 6, 33 and 87. The December images already existed when I tested it against Sector 111. I kept the predicted centers fixed for these plots. A repeat makes the timing more useful, but a binary orbit and the identities of the eclipsing stars remain open.</p>
+<details class="mt-5"><summary class="cursor-pointer font-medium text-white">How to reproduce these figures</summary>
+<p class="mt-3">Cycle 144 gives centers of 4386.36740079 and 4389.01287017 in BJD TDB minus 2,457,000. I used the 8,228 frames in a partial <a href="https://mast.stsci.edu/tesscut/api/v0.1/astrocut?ra=92.0301168&amp;dec=0.703441&amp;y=13&amp;x=13&amp;units=px&amp;sector=111">Sector 111 cutout</a> through December 15. The reference uses each pixel’s median 0.18 to 0.42 day before and after each center, with linear interpolation between those medians.</p>
+<p class="mt-3">The totals sum the four signed pixel losses within ±0.07 day of each prediction. Each pixel uses its own median. The plotted dots use the sum first and then the median. The aperture includes both stars. Its loss cannot tell us the percentage change of A alone.</p>
+<p class="mt-3">The <a href="https://github.com/Kapersky1337/which-star-blinked/tree/main/research/december">code and tables</a> include the original timing rule, a replay with 950 archived frames, tests using the earlier eclipse shapes and <a href="https://tess.mit.edu/observations/sector-112/">January camera directions</a>.</p>
+</details>
+</section>
+<footer class="border-t border-white/20 pt-5 text-sm text-[#aebed1] leading-relaxed">Independent, unreviewed work by Zeel Patel with computational assistance. Data from <a href="https://archive.stsci.edu/missions-and-data/tess">NASA TESS</a> via <a href="https://mast.stsci.edu/tesscut/">MAST TESScut</a>. <a href="index.html">Try the Palomar exposures</a>.</footer>
+</main>
+<script>__SCRIPT__</script>
+</body>
+</html>
