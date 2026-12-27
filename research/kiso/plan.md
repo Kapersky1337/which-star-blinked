@@ -1,0 +1,7 @@
+# Kiso before the next eclipse
+
+28 December 2026 IST. I saw archive search dates and the predicted phases before examining any image pixels. Local analysis record, without independent registration.
+
+In Tomo-e Gozen public stacks from Kiso Observatory, test for a decline toward the December 31, 2019 deep minimum and recovery on December 11, 2019. Try the December 5, 2020 predicted shallow event as a separate check if the field is covered. Use the timing rule from TESS. Survey centers within 24 arcmin can miss the target or a comparison. Check the released FITS astrometry and actual field stars. Avoid calling a coverage miss a flat light curve. Look at other released epochs in the same query within 3.5 hours for the deep events, 2.5 for shallow, if useful and affordable.
+
+Use fixed aperture photometry on A and comparisons C and D where available, with local sky subtraction. Check more than one radius and at least one wider field ensemble. Preserve all attempts and signs. Prefer the same detector, similar field and observing season for matched baseline, outside both clocks by at least 0.3 day. For within-night runs test the direction and size against changes in comparison stars and matched normal exposures. Track clipping and off-frame losses. Neither the number of stars nor the number of frames gives independent statistical trials. Predicted depth need not match a red filter. Negative results and exclusions count. Any new choices after inspecting the images will be described as exploratory.

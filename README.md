@@ -6,6 +6,12 @@
 
 One faint star lost about a third of its red light in a Palomar exposure. Three red dips in the neighborhood of TIC 232274485 localize near **TIC 232274475**, a much fainter star 32 arcseconds southwest. The aim is to test whether the same star fades again at a predicted time. The suggested pairing of two dips in a possible eccentric binary remains unconfirmed.
 
+## Five looks at a fading star
+
+[Can you erase the fade?](https://kapersky1337.github.io/which-star-blinked/kiso.html) On December 5, 2020, the Tomo-e Gozen survey at Kiso Observatory in Japan caught five readings approaching the predicted shallow minimum. The last two averaged less light than the first two for all 1,378 pairs of selected field stars. Only 904 choices preserved every downward step. These are different ways to check the same five images.
+
+[The measurements and replay](research/kiso/) include an imperfect repeat on the following night, two deeper-event windows from 2019 and a [separate profile fit](research/kiso/psf/). Only two useful exposures covered December 31. Methods give roughly 31% to 43% less light in the later one. The decline is clearer than its size.
+
 ## Rewind 205 cycles
 
 [Search the ground observations](https://kapersky1337.github.io/which-star-blinked/rewind.html). In a scan of 739,841 trial periods from 2 to 60 days, the strongest peak for A in ASAS-SN falls near 20.157 days. Both reductions of the same survey agree. The brighter neighbor peaks elsewhere. The [search](research/sweep/) used no TESS dates. I knew the TESS result when I designed it. With the TESS dates restored, [14 of 15 deep windows](research/skypatrol/) show less light than usual at A. September 14, 2022 is the exception.
