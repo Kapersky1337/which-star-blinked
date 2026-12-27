@@ -12,6 +12,12 @@ One faint star lost about a third of its red light in a Palomar exposure. Three 
 
 [Watch the field in 15 seconds](https://kapersky1337.github.io/which-star-blinked/which-star-dimmed.mp4). The star map uses Gaia DR3 coordinates with stylized marker sizes. The curves show the same 20-minute bins as the interactive. Crosses indicate the [positive difference centroids](research/december/verify/fixed.csv) in the wider measurement. The map is a diagram. The time series is measured. No sound.
 
+## What the other archives show
+
+A second set of 25 Palomar cutouts covers [five shallow visits on three nights](research/shallow/) and their comparison images. One strong red exposure lost about 10% of its light. Another was consistent with no change. The combined difference lands near A, as do the earlier red images in the deeper windows. There are now 50 distinct cutouts across the two tests.
+
+[Gaia spectra gave an inconclusive result](research/rv/). The actual dates did no better than many shuffled dates. A useful independent test would be [spectroscopy on January 2 and 13](research/spectra/) around 04:50 UTC, when a common orbit would put the stars at very different relative velocities. There is no measured orbit.
+
 ## Have a test exposure?
 
 [Check your field](https://kapersky1337.github.io/which-star-blinked/check.html) reads plate-solved FITS images on your own device and exports differential measurements. Start with the five Palomar exposures or choose your own. Review [technical limits and tests](web/quick/) and the [three-star comparison check](research/comparisons/). All three red dips survive against each reference separately. Make sure the comparison stars are steady on the night.
