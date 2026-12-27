@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="Zeel Patel">
+<meta name="description" content="Can you spot a star losing a third of its light? Measure 25 Palomar exposures and help test a possible eclipse on January 3, 2027.">
+<link rel="canonical" href="https://kapersky1337.github.io/which-star-blinked/">
+<meta property="og:type" content="website"><meta property="og:url" content="https://kapersky1337.github.io/which-star-blinked/">
+<meta property="og:title" content="Which star blinked?"><meta property="og:description" content="Three stars. One lost about a third of its red light. Play with the telescope data and help test the next prediction.">
+<meta property="og:image" content="https://kapersky1337.github.io/which-star-blinked/preview.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Three stars and their light curves from Palomar. A challenge by Zeel Patel.">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://kapersky1337.github.io/which-star-blinked/preview.png">
+<meta name="theme-color" content="#0a0e16">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; font-src data:; form-action 'none'; base-uri 'none'">
+<title>Which star blinked? · Zeel Patel</title>
+<style>__STYLE__</style>
+</head>
+<body class="bg-[#0a0e16] text-[#f5f3ee] font-[DM] antialiased selection:bg-[#d7eea4] selection:text-black">
+<main class="mx-auto max-w-5xl px-4 sm:px-9 pb-14 [&_a]:underline [&_a]:underline-offset-4 [&_button]:cursor-pointer [&_button:focus-visible]:outline-2 [&_button:focus-visible]:outline-offset-4 [&_button:focus-visible]:outline-[#d0f697]">
+<header class="flex justify-between items-center py-5 sm:py-6 border-b border-white/20 text-[11px] sm:text-[12px] font-medium tracking-[.1em] uppercase">
+<span class="flex items-center gap-2"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><circle r="8.5" cx="12" cy="12" fill="none" stroke="#def7af"/><circle r="3.5" cx="12" cy="12" fill="#def7af"/><circle r="2.6" cx="19" cy="6" fill="#def7af"/></svg>Zeel Patel</span>
+<span class="text-[#a7b3c4]"><a href="#observe" class="text-[#d5f59e]">Observe Jan 3 ↗</a></span></header>
+<div class="pt-6 sm:pt-9">
+<h1 class="font-[IS] text-[clamp(3.1rem,9vw,6rem)] leading-[1.04] tracking-[-.035em] text-balance">Which star <i class="text-[#d5f59e]">blinked?</i></h1>
+<p class="mt-3 text-[#c0c9d6] max-w-[620px] text-base sm:text-lg">One star lost about a third of its red light. Pick the star with the biggest drop at the middle visit. These are real measurements from Palomar.</p>
+</div>
+<div class="mt-6 flex items-center gap-3 flex-wrap justify-between">
+<div class="flex items-center gap-3">
+<button id="prev" aria-label="Previous exposure group" class="rounded border border-white/25 size-9 hover:bg-white/10">←</button>
+<p id="current" class="text-center text-sm sm:text-base tabular-nums font-medium"></p>
+<button id="next" aria-label="Next exposure group" class="rounded border border-white/25 size-9 hover:bg-white/10">→</button>
+</div>
+<div class="flex gap-1 items-center"><span class="mr-2 text-[#aeb9ca] text-xs sm:text-sm">Radius in pixels</span><div id="radii" class="flex gap-1"></div></div>
+</div>
+<div id="choices" class="grid grid-cols-3 gap-1.5 sm:gap-4 mt-4"></div>
+<noscript>This game needs JavaScript. The field guide and the research notes below work without it.</noscript><div id="answer" role="status" aria-live="polite" class="mt-4"></div>
+<p id="caption" class="text-[13px] sm:text-sm text-[#aab6c8] mt-3 leading-relaxed"></p>
+<section class="border-t border-white/20 mt-7 pt-7 scroll-mt-6" aria-labelledby="obs-title" id="observe">
+<p class="text-[#d5f59e] text-[12px] tracking-widest uppercase font-medium">Observation request &nbsp; / &nbsp; TIC 232274475</p>
+<h2 id="obs-title" class="font-[IS] tracking-tight text-[clamp(2.15rem,5vw,3.6rem)] leading-[1.03] mt-2">Will it fade again on January 3?</h2>
+<p class="max-w-[740px] text-[#c6cfdb] mt-4 leading-relaxed">The next deep dip is predicted near <strong class="text-white">15:56 UTC on January 3, 2027</strong>. The timing could drift. A flat light curve with good coverage would matter as much as a dip.</p>
+<div class="mt-5 flex flex-wrap items-center gap-x-5 gap-y-4 text-sm">
+<a class="text-[#d5f59e] font-semibold" href="visibility.html">Check your sky ↗</a>
+<a href="guide.pdf">Finder chart and exposures</a>
+<a href="https://github.com/Kapersky1337/which-star-blinked/issues/new?title=TIC%20232274475%20/%20UTC%20coverage%20offer&amp;body=Event%20date%20%28UTC%29%0AProposed%20start%20and%20end%20%28UTC%29%0ATelescope%20aperture%20and%20filter%0APlanned%2C%20weather%20dependent%20or%20completed%0AOptional%20public%20report%20link%0A%0APlease%20omit%20personal%20details%2C%20exact%20coordinates%20and%20private%20data.%20A%20flat%20light%20curve%20is%20useful%20too.">Offer coverage on GitHub</a>
+<a href="https://github.com/Kapersky1337/which-star-blinked/issues">Coverage reports</a>
+</div>
+<dl class="mt-6 grid gap-5 sm:grid-cols-3 text-sm leading-relaxed">
+<div><dt class="text-[#aab6c8]">Point here · ICRS</dt><dd class="mt-1">06h 08m 07.23s &nbsp; +00° 42′ 12.4″<br>92.030117°, +0.703440°<br>r ≈ 15.5 in ordinary light</dd></div>
+<div><dt class="text-[#aab6c8]">Coverage on January 3 · UTC</dt><dd class="mt-1">13:55 to 17:55 for the minimum<br>10:25 to 21:25 for a full sequence<br>Partial runs welcome</dd></div>
+<div><dt class="text-[#aab6c8]">What to measure</dt><dd class="mt-1">Red filter, 2 to 5 minute cadence. Resolve the bright star 32″ northeast and take short frames to avoid saturation.</dd></div>
+</dl>
+<details class="mt-5 text-[#c6cfdb] leading-relaxed text-sm"><summary class="cursor-pointer text-white font-medium">Observing protocol and how to report</summary>
+<p class="mt-3">Measure the faint target against multiple nonvariable comparison stars. The guide marks C and D. Keep the UTC midpoint of each exposure, filter, exposure time, uncertainty, seeing, and calibrated images. Measure TIC 232274485 separately. Check different aperture sizes. Compare against another night at a similar altitude if possible. Tell us if the brighter star changes instead.</p>
+<p class="mt-3">The model estimates about six hours from first to last contact. The desired run includes time outside the event. A second, shallower candidate minimum falls near January 1 at 00:26 UTC. The planner shows both.</p>
+<p class="mt-3">A GitHub issue is public. Give your UTC window and filter, mark weather risks and keep exact locations or personal details out. A sign-up is voluntary. You retain control of your data. Please share only material you have permission to make public.</p>
+<p class="mt-3"><a href="observations.csv" download>Download a blank observation log</a> · <a href="targets.csv" download>Target and comparison coordinates</a> · <a href="https://github.com/Kapersky1337">Contact Zeel Patel</a></p></details>
+</section>
+<section class="border-t border-white/20 mt-7 pt-6">
+<h2 class="font-[IS] text-[36px] tracking-tight leading-tight">Go back to the detector.</h2>
+<p class="text-[#c0c9d6] text-sm sm:text-base max-w-[660px] mt-2">Step through five visits. The sky and camera change from night to night. A sharp point can look brighter even when its total light stays the same. The circles show which pixels count.</p>
+<div class="grid grid-cols-5 mt-4 gap-1 sm:gap-3" id="visits"></div>
+<div class="mt-3 flex flex-wrap items-center justify-between gap-2 text-sm text-[#bac4d1]">
+<span id="info"></span><a id="file" class="text-[#daefb7]" target="_blank" rel="noreferrer">Open the original FITS file ↗</a></div>
+</section>
+<details id="story" class="border-t border-white/20 mt-7 pt-5 text-[#ced5df] leading-relaxed text-[15px] [&_p]:mb-4">
+<summary class="text-white cursor-pointer text-base font-medium">All five results, the prediction and the limits</summary>
+<div class="max-w-[760px] mt-5">
+<p>A NASA TESS signal near TIC 232274485 pointed to a star 32 arcseconds away. A timing rule from TESS picked out the three faintest red and two faintest green observations of that fainter star in 634 accepted measurements from the Zwicky Transient Facility. They span three nights.</p>
+<p>This page goes back to the same five telescope exposures and 20 surrounding exposures. It measures light directly from the detector values stored here. Change the radius at the top to recalculate every row.</p>
+<div id="table" class="mb-5"></div>
+<p>The chart under each star uses the exposure’s magnitude zero point and scales the four comparison dates to a median of 100. Each time step is one visit. For the table I divide the proposed source’s flux by the geometric mean of the other two stars, then compare that ratio with its median in log space over the four surrounding visits. This removes much of the shared variation.</p>
+<p>Three dips in red persist when measured against five other comparison stars. The fitted positions of the missing red light fall within 0.17 arcsecond of TIC 232274475. Allow a few tenths of an arcsecond in practice. Removing a comparison frame with a flagged pixel changes the March red loss at a 4 pixel radius from 34.9% to 34.6%.</p><p>The green sample fell short of a planned minimum of three. All five measurements arrived earlier than the predicted centers. The ranking was noticed after seeing the data. These are repeat measurements of archival frames, so they cannot count as a fresh confirmation.</p>
+<p>Why follow this one? The proposed pair of dips is separated by just 13.12% of a cycle. Only two of the 4,035 entries with both timings in <a href="https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJS%2F279%2F50%2Ftable3&amp;-out.max=unlimited">Kostov et al. Table 3</a> have a smaller fraction. If both dips come from one binary seen edge-on, that spacing implies an eccentricity of at least about 0.62. The pairing and viewing angle remain open. <a href="orbit.pdf">See the orbit calculation and failed fits.</a></p><p class="text-[#ddf6b7]">The next test is January 3, 2027, near 15:56 UTC or 21:26 IST. The model predicts the fainter star will fade more than the bright neighbor. Allow at least two hours on either side of the predicted minimum. Timing may drift.</p>
+<p>The bright neighbor saturated in 21 of the 25 frames and is excluded from the game. Both it and the proposed source appear in <a href="https://doi.org/10.3847/1538-4365/ade2d8/data1">Kostov et al.’s screening list</a>. An unresolved source could still contribute. Neither a planet nor a first discovery is established.</p>
+<p><a href="guide.pdf">Field guide</a> &nbsp; · &nbsp; <a href="visibility.html">Check visibility</a> &nbsp; · &nbsp; <a href="timing.html">Test the timing</a></p>
+</div></details>
+<details class="border-t border-white/20 mt-5 pt-5 text-[#ced5df] text-sm leading-relaxed">
+<summary class="text-white cursor-pointer text-base font-medium">Pixel data and method</summary>
+<p class="mt-4 max-w-[720px]">Each panel shows 17 × 17 detector samples around a fixed Gaia DR3 position. The page reads a 27 × 27 grid of science image values per star. It subtracts the median sky level at radii of 8 to 12 pixels and counts the fraction of each pixel inside the aperture on a 16 × 16 subgrid. A shared square-root scale clips sky-subtracted values below 0 and above 2,000 counts for display only. The charts and table use unclipped values.</p>
+<p class="mt-3 max-w-[720px]">For each date I chose the nearest two accepted visits on each side in the same filter, excluding times within 0.45 day of either predicted dip. No visits were selected by brightness. Each original image is linked above. The game changes the order of the three stars between exposures. Measurement choices and interpretation are exploratory.</p>
+</details>
+<section class="border-t border-white/20 mt-6 pt-5"><h2 class="font-[IS] text-3xl tracking-tight">Check the evidence</h2>
+<p class="mt-2 leading-relaxed text-[#c6cfdb] max-w-[710px] text-sm">The pair of dips is 2.65 days apart, followed by a wait of 17.51 days. Both stars had already been flagged for screening. The source and orbit are hypotheses. Nine trial fits failed a basic check on how much light the stars could supply.</p>
+<div class="flex flex-wrap items-center gap-x-5 gap-y-3 mt-4 text-sm text-[#d5f59e]"><a href="orbit.pdf">The short way around</a><a href="timing.html">Test all 634 measurements</a><a href="residuals.svg">Locate the missing light</a><a href="https://github.com/Kapersky1337/which-star-blinked">Data and code</a></div>
+<div class="flex items-center flex-wrap mt-6 gap-4 text-sm"><button class="rounded border border-white/30 px-4 py-2 hover:bg-white/10" id="share">Share the challenge ↗</button><span role="status" id="share-status" class="break-all text-[#c6cfdb]"></span></div></section>
+<footer class="text-xs leading-relaxed text-[#aab6c8] border-t border-white/20 mt-6 pt-5">Zeel Patel · 27 December 2026 · Independent analysis with computational assistance<br><a href="https://irsa.ipac.caltech.edu/Missions/ztf.html">ZTF via NASA/IPAC IRSA</a> · <a href="https://archive.stsci.edu/hlsp/qlp">TESS QLP via MAST</a> · <a href="https://www.cosmos.esa.int/web/gaia/dr3">ESA Gaia and DPAC</a></footer>
+</main>
+<script id="data" type="application/json">__JSON__</script><script>__SCRIPT__</script>
+</body></html>

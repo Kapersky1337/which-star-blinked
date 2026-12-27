@@ -1,0 +1,43 @@
+# Which star blinked?
+
+**Zeel Patel · Ahmedabad · 28 December 2026**
+
+[Try the telescope data](https://kapersky1337.github.io/which-star-blinked/) · [Check your sky](https://kapersky1337.github.io/which-star-blinked/visibility.html) · [Field guide](guide.pdf) · [Orbit and caveats](orbit.pdf)
+
+One faint star lost about a third of its red light in a Palomar exposure. Three red dips in the neighborhood of TIC 232274485 localize near **TIC 232274475**, a much fainter star 32 arcseconds southwest. The aim is to test whether the same star fades again at a predicted time. The suggested pairing of two dips in a possible eccentric binary remains unconfirmed.
+
+## Help test the prediction
+
+The provisional center is **January 3, 2027 at 15:56 UTC**. The most useful continuous coverage is roughly 10:25 to 21:25 UTC. The minimum search alone spans about 13:55 to 17:55 UTC. These are planning margins. The center could shift.
+
+- Center on 06h 08m 07.23s, +00° 42′ 12.4″ ICRS. The proposed source has r around 15.5. [Four positions](targets.csv) include two comparison candidates. Confirm stability, linearity and separation on your instrument.
+- A red series with 2 to 5 minute sampling would help. Record the UTC midpoint, filter, exposure, uncertainty and image quality. Take separate short frames for the brighter neighbor. [Blank log](observations.csv)
+- [Offer a time window or share a public report](https://github.com/Kapersky1337/which-star-blinked/issues). Include a UTC interval and filter. State whether you are offering coverage or reporting a completed sequence. Avoid private details, precise locations and proprietary data. Flat light curves are useful. Keep the original images and calibration files.
+- A shallower dip is predicted January 1 at 00:26 UTC. The star will be close to the horizon in Ahmedabad at that time. The [visibility planner](https://kapersky1337.github.io/which-star-blinked/visibility.html) covers both dates.
+
+## What the data support
+
+A TESS timing rule picked out the three faintest red and two faintest green measurements among 634 accepted ZTF points across three nights. The ranking is retrospective. Green has fewer than the three planned observations per band. [Move the timing windows](https://kapersky1337.github.io/which-star-blinked/timing.html) or [read the original selection note](timing.pdf). Its four-hour selection interval was an archival search width. For actual observing allow about six hours plus baseline and timing drift.
+
+[Remeasuring 25 ZTF images](research/frames/loss.csv) gives three losses of 32.27%, 34.92% and 22.86% in red. An alternative reduction with five other comparison stars gives [similar results](research/checks/stability.csv). Omitting a control with a flagged detector pixel changes 34.92% to 34.61%. The bright neighbor saturates in every event image. [Difference imaging](research/centroid/README.md) localizes the missing red light within a few tenths of an arcsecond of the proposed source. A closer unresolved companion remains possible.
+
+The proposed 2.64547 day gap is 13.12% of a 20.15665 day period. If these are opposite eclipses of one edge-on Keplerian binary, the [timing method of Dong, Katz and Socrates](https://arxiv.org/abs/1201.4399) implies a minimum eccentricity near 0.62. Inclination, timing drift and misidentification matter. Nine of 24 trial shapes violate the available light under a two-uniform-disc interpretation. The other trials do not establish an orbit.
+
+In [Kostov et al. Table 3](https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJS%2F279%2F50%2Ftable3&-out.max=unlimited) only 2 of the 4,035 rows with both timings have a smaller fractional gap. In [Tang et al. Table 1](https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FAJ%2F170%2F356&-out.max=unlimited) the count is 4 of 514. These are separate, selected samples. Neither comparison is a global ranking. Both targets already appeared in [Kostov et al. Table 2](https://doi.org/10.3847/1538-4365/ade2d8/data1). Priority and classification are open.
+
+## Reproduction
+
+The public site works without installation. To reproduce the calculations use Python 3.14 in a clean environment, install the packages in [requirements.txt](research/requirements.txt) and run the following from the repository root.
+
+```sh
+python -m pip install -r research/requirements.txt
+python research/replay.py
+```
+
+The replay downloads the 25 public IRSA science cutouts and checks them against the [source manifest](research/frames/sources.csv). It uses fixed Gaia coordinates, median sky and fractional apertures, regenerates the plotted detector grids, reruns the centroid checks and fits the reduced TESS time series in [profiles.json](research/orbit/profiles.json). [Input FITS records](research/orbit/sources.json) document the original TESS products. Archive updates may change hashes. The catalog comparison uses the two catalog links above, saved in research/orbit/catalogs with the filenames given in [counts.py](research/orbit/counts.py). Run that script from research/orbit. The initial results are in [comparison.json](research/orbit/comparison.json).
+
+To rebuild the interactive after running the replay, install the dependencies in web with npm and run `python build.py` there. The site uses local fonts. It does not collect observer locations.
+
+## Sources and credit
+
+Independent, unreviewed work by Zeel Patel with computational assistance. Data from the [Zwicky Transient Facility](https://irsa.ipac.caltech.edu/Missions/ztf.html) at Palomar via NASA/IPAC IRSA, NASA TESS via MAST including [TESS-SPOC](https://archive.stsci.edu/hlsp/tess-spoc), [QLP](https://archive.stsci.edu/hlsp/qlp) and [T16](https://doi.org/10.17909/8nxx-tw70), [ESA Gaia and DPAC](https://www.cosmos.esa.int/web/gaia/dr3), and catalogs via CDS VizieR. The investigation began with timing information from [Roth et al.](https://doi.org/10.3847/1538-4365/ae5b6c/data2). Survey data and third-party material retain their own terms.
