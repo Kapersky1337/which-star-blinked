@@ -10,6 +10,8 @@ One faint star lost about a third of its red light in a Palomar exposure. Three 
 
 [Two dips. The same four pixels.](https://kapersky1337.github.io/which-star-blinked/december.html) The earlier clock placed both December events in an additional TESS sector. Both show up near the fainter star. Explore the effect of flagged frames and [reproduce the measurements](research/december/). The planned January TESS pointing misses this field.
 
+[Watch the field in 15 seconds](https://kapersky1337.github.io/which-star-blinked/which-star-dimmed.mp4). The star map uses Gaia DR3 coordinates with stylized marker sizes. The curves show the same 20-minute bins as the interactive. Crosses indicate the [positive difference centroids](research/december/verify/fixed.csv) in the wider measurement. The map is a diagram. The time series is measured. No sound.
+
 ## Help test the prediction
 
 The provisional center is **January 3, 2027 at 15:56 UTC**. The most useful continuous coverage is roughly 10:25 to 21:25 UTC. The minimum search alone spans about 13:55 to 17:55 UTC. These are planning margins. The center could shift.

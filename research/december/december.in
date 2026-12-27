@@ -10,7 +10,8 @@
 <meta property="og:image" content="https://kapersky1337.github.io/which-star-blinked/december.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Two dimming events in the same TESS pixels. Measurement by Zeel Patel.">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://kapersky1337.github.io/which-star-blinked/december.png">
 <meta name="theme-color" content="#0a0e16">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; font-src data:; form-action 'none'; base-uri 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; font-src data:; media-src 'self'; img-src 'self'; form-action 'none'; base-uri 'none'">
+<link rel="icon" href="star.svg">
 <title>Two dips. The same four pixels. · Zeel Patel</title>
 <style>__STYLE__</style>
 </head>
@@ -22,6 +23,17 @@
 <h1 class="mt-4 font-[IS] text-[clamp(3.1rem,8vw,5.7rem)] leading-[1.02] tracking-[-.027em] text-balance">Two dips. <i class="text-[#d5f59e]">The same four pixels.</i></h1>
 <p class="mt-5 max-w-[760px] text-lg sm:text-xl text-[#d1dbe8] leading-relaxed">A 20.16-day cycle pointed to dips on December 11 and 14. I checked a new set of NASA images. Both dips are there, and the same patch of sky gets darker each time.</p>
 <p class="mt-3 max-w-[720px] leading-relaxed text-[#b7c5d6]">The strongest loss is closer to faint star A than to bright star B, just 32 arcseconds away. TESS has moved on. On January 3, a ground telescope could catch the pair separately.</p>
+<div class="mt-5 flex items-center gap-5 flex-wrap text-sm text-[#d5f59e]">
+<button id="watch" class="py-2 px-3 border border-[#d5f59e]/60 rounded font-medium hover:bg-white/10" aria-haspopup="dialog" type="button">▷ &nbsp; Watch in 15 seconds</button>
+<button id="share-clip" class="underline underline-offset-4" type="button">Share the evidence ↗</button>
+<a href="which-star-dimmed.mp4" download>Save video</a>
+</div>
+<p id="copy-state" class="text-sm text-[#d5f59e] [overflow-wrap:anywhere]" role="status"></p>
+<dialog id="film" class="m-auto bg-[#0a0e16] text-white p-3 rounded-xl border border-white/20 backdrop:bg-black/85 max-w-[94vw] max-h-[97dvh]" aria-labelledby="movie-title">
+<div class="flex justify-between items-center gap-4 mb-2"><h2 class="text-sm" id="movie-title">Which star dimmed?</h2><form method="dialog"><button id="close-clip" class="py-1 px-3 text-sm rounded hover:bg-white/15" type="submit">Close ×</button></form></div>
+<video class="mx-auto max-h-[72dvh] w-auto max-w-[83vw] aspect-[9/16] rounded" controls muted playsinline preload="none" width="1080" height="1920" poster="which-star-dimmed.jpg" src="which-star-dimmed.mp4" aria-describedby="video-note" aria-label="Two December dips in TESS data. Silent, captioned film."></video>
+<p id="video-note" class="mt-3 max-w-xs text-sm text-[#c8d2e1]">Both dips point near the fainter star. Test the January 3 forecast by measuring each star separately.</p>
+</dialog>
 </div>
 <section class="mt-8 sm:mt-10">
 <h2 class="sr-only">Compare the two dips</h2>
@@ -36,6 +48,7 @@
 <p class="text-[#d5f59e] text-xs tracking-widest font-medium uppercase">Next deep dip &nbsp; / &nbsp; January 3, 2027</p>
 <h2 class="font-[IS] tracking-tight mt-2 text-[clamp(2.5rem,6vw,4.5rem)] leading-[1.06]">Can you watch at <i>15:56 UTC?</i></h2>
 <p class="mt-4 text-[#c4cfdf] max-w-[720px] leading-relaxed">That’s 9:26 pm in India. The time could shift. Aim for 13:55 to 17:55 UTC around the predicted minimum, or cover part of the wider 10:25 to 21:25 UTC run. A steady star would tell us something too.</p>
+<p class="mt-4 max-w-[720px] text-[#c4cfdf] leading-relaxed"><strong class="text-white">Only have an hour?</strong> Try to cover as much of <a href="https://github.com/Kapersky1337/which-star-blinked/tree/main/research/december/timing">15:20 to 16:30 UTC</a> as you can. Get a second series on a nearby night with the same filter. A flat bottom alone could look like an ordinary night.</p>
 <p class="mt-4 max-w-[720px] leading-relaxed">Measure TIC 232274475 (A, r ≈ 15.5) separately from TIC 232274485 (B). A red exposure every 2 to 5 minutes would help. Take shorter exposures for B.</p>
 <div class="mt-6 flex flex-wrap items-center gap-5 text-sm font-medium"><a class="inline-flex bg-[#d5f59e] text-[#0a0e16] py-3 px-4 rounded hover:bg-[#e3ffbc] focus-visible:outline-white" href="visibility.html">Check your sky ↗</a><a href="guide.pdf">Finder chart</a><a href="index.html#observe">Offer a time slot</a><a href="minimum.ics">Calendar</a></div>
 </section>
