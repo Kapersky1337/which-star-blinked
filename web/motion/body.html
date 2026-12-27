@@ -1,0 +1,57 @@
+<header class="flex justify-between gap-3 items-center py-5 border-b border-white/20 text-xs font-medium tracking-wider uppercase"><a href="index.html">Which star blinked?</a><a class="text-[#d5f59e]" href="index.html#observe">Observe Jan 3 ↗</a></header>
+<p class="text-sm text-[#b6c6db] mt-7">Zeel Patel &nbsp; / &nbsp; Gaia DR4 &nbsp; / &nbsp; December 28, 2026</p>
+<h1 class="mt-3 font-[IS] text-[clamp(3rem,7.7vw,5.6rem)] tracking-[-.025em] text-balance leading-[1.04]">Can you <i class="text-[#d5f59e]">hide a star?</i></h1>
+<p class="max-w-3xl mt-4 text-lg sm:text-xl leading-relaxed text-[#d6e0ee]">If two stars look like one, dimming one of them should pull the center of light toward the other. Gaia saw a 15% drop. Its position measurement barely changed. Could a second star still be hiding here?</p>
+<p class="mt-3 max-w-3xl leading-relaxed text-[#b6c6db]">Move the gold dot around the circle. It marks a possible source of the lost light, five milliarcseconds from the original center. Try to match all three measurements at once.</p>
+<section class="mt-6 border-y border-white/20 py-6 grid items-center gap-7 md:gap-10 md:grid-cols-[.88fr_1.12fr]" aria-label="Compare directions">
+<div>
+<div class="flex items-center justify-between gap-2"><label for="pa" class="text-base font-medium">Direction of the source</label><output for="pa" id="bearing" class="font-medium text-xl text-[#ffc178] tabular-nums">44°</output></div>
+<svg viewBox="0 0 320 320" id="sky" class="mt-2 mx-auto max-w-[300px] w-full aspect-square touch-none cursor-crosshair select-none" aria-hidden="true">
+<defs><radialGradient id="glow"><stop stop-color="#ffcc84" stop-opacity=".46"/><stop offset="1" stop-color="#ffcf83" stop-opacity="0"/></radialGradient></defs>
+<circle cx="160" cy="160" r="112" fill="#111b29" stroke="#7990a8" stroke-width="1"/>
+<g fill="none" stroke="#465368" stroke-dasharray="2 5"><circle cx="160" cy="160" r="56"/><path d="M160 35v250M35 160h250"/></g>
+<g stroke="#6a7c93">__TICKS__</g>
+<g stroke="#c3e2ff" stroke-width="1" opacity=".8">__SCANS__</g>
+<g fill="#b9c9da" font-size="13" text-anchor="middle"><text x="160" y="18">N</text><text x="15" y="165">E</text><text x="305" y="165">W</text><text x="160" y="311">S</text></g>
+<line id="arm" x1="160" y1="160" x2="160" y2="160" stroke="#ffc178" stroke-width="1.8" stroke-dasharray="4 4"/>
+<circle cx="160" cy="160" r="6" stroke="#0a0e16" stroke-width="2" fill="white"/>
+<g id="point"><circle r="23" fill="url(#glow)"/><circle r="10" fill="#121821" stroke="#ffc178" stroke-width="1.2"/><circle r="6" fill="#ffc178"/></g>
+</svg>
+<input type="range" min="0" max="360" step="1" value="44" id="pa" class="block accent-[#ffc178] w-full h-8 cursor-pointer" aria-describedby="legend">
+<div class="mt-2 grid grid-cols-2 gap-2 text-sm [&_button]:rounded [&_button]:border [&_button]:border-white/25 [&_button]:py-3 [&_button]:px-1 [&_button]:aria-pressed:bg-[#ffc178] [&_button]:aria-pressed:text-[#10131a]">
+<button type="button" data-angle="44">Along scans · 44°</button>
+<button type="button" data-angle="314">Across · 314°</button></div>
+<p id="legend" class="mt-3 text-sm text-[#b6c6db] leading-relaxed">Thin blue lines mark three scans. Two nearly overlap. Angles run east from north, with east on the left.</p>
+</div>
+<div>
+<h2 class="font-[IS] leading-tight text-[2rem]">How far did the light move?</h2>
+<p class="text-sm text-[#b6c6db] mt-2 leading-relaxed">Shifts along each scan in milliarcseconds (mas). The sign tells you which way the light moved.</p>
+<div class="flex items-center gap-5 mt-4 text-sm"><span class="text-[#d5f59e]">● &nbsp;Gaia</span><span class="text-[#ffc178]">◆ &nbsp;Your model</span></div>
+<div class="flex justify-between mt-5 text-xs text-[#b6c6db]"><span>−1 mas</span><span>0</span><span>+1 mas</span></div>
+__ROWS__
+<p class="mt-5 text-sm text-[#b6c6db] leading-relaxed">Gray bands show typical scatter around each measured shift. I used the 95th percentile of absolute errors on 76 ordinary visits. This is a visual guide.</p>
+<div class="mt-5 border-t border-white/15 pt-4" aria-live="polite" aria-atomic="true"><p class="text-[#f5f3ee] text-lg">Largest gap &nbsp; <strong class="tabular-nums font-medium text-[#ffc178]"><span id="err"></span> mas</strong></p>
+<p id="explain" class="mt-1 min-h-14 leading-relaxed text-[#cfdbeb]"></p></div>
+</div>
+</section>
+<noscript><p class="py-5">Enable JavaScript to change the direction. At 44° the largest disagreement is 0.956 mas. At 314° it is 0.086 mas.</p></noscript>
+<article class="max-w-[740px] leading-relaxed text-[#c9d5e5] space-y-4">
+<h2 class="mt-8 font-[IS] text-4xl text-white">A blind spot in the sky</h2>
+<p>At 44° the model misses one measurement by 0.956 mas. Turn the same source a quarter turn to 314° and the largest difference falls to 0.086 mas. Gaia measures most precisely along its scan. These three visits looked along nearly the same axis, so a shift across it could slip through.</p>
+<p>I used a timing prediction from TESS to find the three visits. They caught two separate shallow events at TIC 232274475, the fainter star in <a href="index.html">the Palomar images</a>. The three positions look ordinary. Each difference from the expected position was under 0.14 mas in the main fit. An independent fit to individual detectors gave a maximum of 0.155 mas.</p>
+<p>The gold dot is hypothetical. Its distance is 0.005 arcseconds, measured from the original center of light. The bright star in the Palomar field is much farther away on the sky, 32 arcseconds from the faint one. The experiment assumes two unresolved sources, a fixed geometry and a simple average weighted by brightness.</p>
+<details class="border-y border-white/15 py-4"><summary class="cursor-pointer font-medium text-white">What could change the result?</summary>
+<p class="mt-3">Gaia excluded some brightness samples on all three visits from the long-term mean as outliers. It kept them in the individual visit measurements. Dropping every flagged visit can erase real dips. The astrometry used 26 detector positions accepted by Gaia. Changing color, blending, image processing and real orbital motion can affect the comparison. The approximate model here assumes the brightness changes are real.</p>
+<p class="mt-3">Gaia missed the deeper events. This test cannot tell us whether the two dips come from the same pair, place a circular limit around the source or establish an orbit. The data and measurements are archival. The analysis is exploratory.</p>
+<p class="mt-3"><a href="https://github.com/Kapersky1337/which-star-blinked/tree/main/research/motion">Read the analysis and replay it ↗</a></p>
+</details>
+<h2 class="pt-3 text-4xl font-[IS] text-white">The next test is deeper.</h2>
+<p>The next predicted deep minimum is January 3, 2027 at 15:56 UTC. From the ground, a telescope can separate the two visible stars and measure which one fades. The tiny offset in this experiment would be beyond ordinary ground imaging.</p>
+<div class="flex flex-wrap gap-5 text-[#d5f59e]"><a href="index.html#observe">Plan a measurement ↗</a><a href="december.html">Check the TESS evidence</a><a href="https://github.com/Kapersky1337/which-star-blinked/tree/main/research/motion">Data and code</a></div>
+</article>
+<footer class="mt-10 py-5 border-t border-white/20 text-sm leading-relaxed text-[#a6b5c9]">Independent analysis by Zeel Patel with computational assistance. Unreviewed.<br>Data from <a href="https://www.cosmos.esa.int/web/gaia/">ESA Gaia</a> and <a href="https://www.cosmos.esa.int/web/gaia/dpac/consortium">DPAC</a>. <a href="https://gea.esac.esa.int/archive/documentation/GDR4/Gaia_archive/chap_datamodel/sec_dm_astrometry/ssec_dm_epoch_astrometry.html">Gaia DR4 astrometry</a> · <a href="https://gea.esac.esa.int/archive/documentation/GDR4/Gaia_archive/chap_datamodel/sec_dm_photometry/ssec_dm_epoch_photometry.html">Photometry</a></footer>
+</main>
+<script type="application/json" id="observations">__DATA__</script>
+<script>__SCRIPT__</script>
+</body>
+</html>

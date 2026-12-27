@@ -1,0 +1,9 @@
+# Image check plan
+
+The three closest accepted W1 catalog detections to predicted eclipse centers in the source table already look dim. This is a retrospective check of the same observations using Level 1b pixels. Keep these three exposures and every same-visit off frame passing the catalog quality checks at A, B, C and D. B failed the profile fit cut on the deep frame. Do not hide it. Use the companion WISE analysis clock and classifications. Freeze the frame list and measurement plan before looking at image pixels.
+
+Retrieve W1 intensity cutouts centered on 92.0368,+0.6995 with size 112 pixels. Retrieve matching mask cutouts if supported. Project the 2016 Gaia coordinates to each frame using its WCS. Use fixed positions with no fitting to the disappearing light. Report missing or clipped apertures. No replacement frames.
+
+Primary measurement is a 2.5 pixel radius circular aperture with fractional edge weights at least 16 by 16, subtracting the median background between 5 and 8 pixels. Use the frame magnitude zero point and compare each star to the median magnitude over available off frames from that visit. Positive residual means fainter. Also compare A relative to B, C and D separately. Give control scatter and leave-one-control-out changes. Require at least three usable off observations per comparison. No p value.
+
+Check 1.5, 2 and 3.5 pixel radii, alternate background, flagged pixels and a fixed Gaussian fit with planar background. Inspect the sky-aligned off minus event images around A and B and estimate the center of positive lost light near A within 2.5 pixels. Test artifacts from B and any detector edge. Registered images and fitted profiles can be sensitive to undersampling. Do not interpret a centroid as resolving an unresolved blend. Show all three results even if weak or contrary.

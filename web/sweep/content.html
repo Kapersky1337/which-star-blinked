@@ -1,0 +1,41 @@
+<header class="flex items-center justify-between gap-2 py-5 border-b border-white/20 text-xs font-medium tracking-wider uppercase"><a href="index.html">Which star blinked?</a><a class="text-[#d5f59e]" href="index.html#observe">Observe Jan 3 ↗</a></header>
+<p class="mt-8 text-sm text-[#b6c6db]">Zeel Patel &nbsp; / &nbsp; December 28, 2026 &nbsp; / &nbsp; Research note</p>
+<h1 class="mt-3 font-[IS] text-[clamp(3.5rem,8.5vw,6rem)] leading-[1.02] tracking-tight text-balance">Rewind <i class="text-[#d5f59e]">205 cycles.</i></h1>
+<p class="mt-5 text-xl sm:text-2xl leading-snug sm:leading-snug max-w-3xl text-[#e1e7ed]">On September 8, 2015, Gaia caught a faint star losing light. Three days later, a telescope on Earth measured less light there too. Could those two dates tell us when to look in January 2027?</p>
+<p class="mt-4 max-w-[740px] leading-relaxed text-[#c5d0de]">A sequence in NASA’s TESS images repeats every 20.15665 days. Count back 205 cycles from the two January predictions and you land on those September dates. I wanted to know if the ground data could find the period on their own.</p>
+<div class="mt-5 flex gap-x-6 gap-y-3 flex-wrap text-[#d5f59e]"><a href="#next">Help test the prediction</a><a href="https://github.com/Kapersky1337/which-star-blinked/tree/main/research/sweep">Reproduce the search ↗</a></div>
+<section class="mt-8 border-y border-white/20 py-7">
+<h2 class="font-[IS] leading-tight text-4xl sm:text-5xl tracking-tight">Take the dates away.</h2>
+<p class="mt-3 text-[#c5d0de] max-w-3xl leading-relaxed">I searched the ASAS-SN archive for a repeating drop at any phase, testing 739,841 periods from 2 to 60 days. I already knew the TESS result. The search used only the ground measurements. Switch stars to see where the pattern appears.</p>
+<div class="mt-6 flex flex-wrap gap-3 [&_button]:py-3 [&_button]:px-3 [&_button]:text-sm [&_button]:font-medium [&_button]:aria-pressed:bg-[#d5f59e] [&_button]:aria-pressed:text-[#10171e]">
+<div role="group" aria-label="Star" class="grid grid-cols-2 rounded border border-white/30"><button type="button" data-type="star" data-value="A">Faint A</button><button type="button" data-type="star" data-value="B">Bright B</button></div>
+<div role="group" aria-label="Measurement" class="grid grid-cols-2 rounded border border-white/30"><button type="button" data-type="kind" data-value="sub">Difference</button><button type="button" data-type="kind" data-value="red">Aperture</button></div>
+</div>
+<div aria-live="polite" aria-atomic="true" class="mt-5 flex flex-wrap items-baseline gap-x-4 gap-y-1"><span class="text-xs text-[#bccbdb] tracking-wider uppercase">Top peak</span><strong class="text-[#d5f59e] tabular-nums font-medium text-3xl"><span id="best">20.157</span> days</strong></div>
+<div class="relative mt-4">
+<svg viewBox="0 0 1000 250" preserveAspectRatio="none" aria-label="Peak score by trial period" role="img" class="block w-full h-[178px] sm:h-[230px] overflow-visible">
+<path d="M8 32.4H992M8 85.8H992M8 139.2H992M8 192.6H992M8 246H992" stroke="#324156" stroke-width="1"/>
+<path id="ticks" stroke="#afccec" stroke-width="1.4" fill="none"/>
+<path d="M__TARGET__ 0V246" stroke="#ffc178" stroke-width="2.5" stroke-dasharray="4 5" fill="none"/>
+<circle id="peak" r="7" fill="#d5f59e" stroke="#111827" stroke-width="2"/>
+</svg>
+<div class="relative h-7 mt-2 text-xs text-[#c3d0e1] tabular-nums">__LABELS__</div>
+</div>
+<p class="text-sm text-[#b6c6db] leading-relaxed"><span class="text-[#ffc178]">Dashed line · TESS period</span> &nbsp; <span class="text-[#d5f59e]">Dot · strongest peak</span><br>Period in days, on a log scale. Higher scores mean a better match to a repeating dip. The chart shows the best score in each of 1,200 period intervals.</p>
+<p id="summary" class="mt-4 max-w-3xl leading-relaxed text-[#f0f4f7]" aria-live="polite"></p>
+<noscript>Both measurements of A peak near 20.157 days. The peaks on B fall near 2 and 47 days.</noscript>
+<p class="mt-3 max-w-3xl text-[#b6c6db] leading-relaxed">Difference photometry measures what changed relative to a reference image. Aperture photometry counts light in a circle. They use overlapping exposures. The next strongest period for A is about twice as long. The search alone cannot settle the orbit.</p>
+</section>
+<section class="py-8 border-b border-white/20">
+<h2 class="font-[IS] tracking-tight text-4xl sm:text-5xl leading-tight">One night goes the other way.</h2>
+<p class="mt-4 max-w-3xl text-[#c5d0de] leading-relaxed">Now put the TESS dates back. ASAS-SN sampled 15 predicted deep events. Faint star A was below its usual brightness in 14. The exception was September 14, 2022. Select a bar to read the measurement.</p>
+<div class="mt-6 flex gap-5 flex-wrap text-sm text-[#d5f59e]"><button type="button" class="underline underline-offset-4" id="first">First night</button><button type="button" id="exception" class="underline underline-offset-4">The exception</button></div>
+<div id="bars" class="mt-4 relative grid grid-cols-[repeat(15,minmax(0,1fr))] h-44 before:absolute before:bottom-[18%] before:w-full before:border-t before:border-white/50" role="group" aria-label="Faint star A, individual deep windows"></div>
+<div class="mt-1 flex justify-between text-xs text-[#c3d0e1]"><span>2015</span><span>15 sampled cycles</span><span>2026</span></div>
+<p id="sample" class="text-lg mt-4 tabular-nums text-white" aria-live="polite"></p>
+<p class="mt-2 max-w-3xl text-[#b6c6db] leading-relaxed text-sm">Blue rises with missing light. Gold shows extra light. The bars are ordered by date and spaced evenly. Loss is the median difference from each camera’s usual reading in that field and filter. Dates use the barycentric calendar. The measurement switch above changes both charts. This one always shows A.</p>
+<details class="mt-5 text-[#c5d0de] text-sm leading-relaxed max-w-3xl"><summary class="cursor-pointer text-base text-white font-medium">Why do the counts change?</summary>
+<p class="mt-3">The free search selected 13 visits using a narrow box. It missed two dates covered by the wider windows, November 18, 2020 and September 14, 2022. Both were sampled over an hour before the predicted center. A second test used fixed windows about four hours wide around TESS predictions. It grouped measurements by cycle and kept flux values even when the software couldn’t report a reliable magnitude. Requiring nearby reference nights on both sides left five aperture events and six difference events. All showed less light.</p>
+<p class="mt-3">The two 2015 measurements came from different telescopes and filters. The shallow Gaia visit was 54 minutes before the model center. The three ground exposures were 17 to 21 minutes after the deeper prediction. Gaia excluded brightness samples from its long-term mean as outliers but kept them in the September 8 visit measurement. The later visit lacks comparison nights on both sides within a week. Neither observation fixes the exact time of minimum.</p>
+<p class="mt-3">The ground survey did poorly on the shallow prediction. The bright neighbor even dimmed in one local comparison. The effect changed with the choice of baseline. New observations should measure both stars separately, with short exposures to avoid saturating the bright one.</p></details>
+</section>

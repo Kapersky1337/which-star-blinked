@@ -1,0 +1,289 @@
+[
+  {
+    "name": "headers.csv",
+    "url": "https://api.skymapper.nci.org.au/public/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+%2A+FROM+dr4.images+WHERE+image_id+IN+%2820171123173307%2C20171125172539%2C20171125172739%2C20180105132244%2C20180105132344%2C20180105132424%2C20180105132449%2C20180105132514%2C20180105132544%2C20180107131423%2C20180108130904%2C20180108131004%2C20180108131044%2C20180108131135%2C20180108131205%2C20180110130218%2C20180110130242%2C20180110130307%2C20180110130337%2C20180117123343%2C20180117123443%2C20180117123522%2C20180117123547%2C20180117123612%2C20180117123642%2C20180118122951%2C20180118123051%2C20180118123131%2C20180118123200%2C20180118123224%2C20180118123258%2C20180120122246%2C20180120122426%2C20180120122451%2C20180120122516%2C20180120122546%2C20180121121851%2C20180121121951%2C20180121122032%2C20180121122057%2C20180121122124%2C20180121122154%2C20180122140545%2C20180122140646%2C20180122140726%2C20180122140751%2C20180122140821%2C20180122140851%2C20180213104842%2C20180213104942%2C20180213105022%2C20180213105047%2C20180213105112%2C20180213105142%2C20180214104422%2C20180214104523%2C20180214104653%2C20180214104723%2C20180215104017%2C20180215104118%2C20180215104158%2C20180215104223%2C20180215104248%2C20180215104318%2C20180327092901%2C20180327092941%2C20180327093041%2C20180327093109%2C20180327093134%2C20180327093204%2C20180406091732%2C20180406091900%2C20181115165702%2C20181115165727%2C20181115165753%2C20181115165823%2C20181116173137%2C20181116173337%2C20181117172655%2C20181117172855%2C20181225152337%2C20181225152438%2C20181225152519%2C20181225152545%2C20181225152610%2C20181225152641%2C20181228141456%2C20181228141656%2C20181228142057%2C20181228142459%2C20181228143301%2C20181229140709%2C20181230140517%2C20181230140719%2C20190124123947%2C20190124124149%2C20191101174940%2C20191101175140%2C20191101175340%2C20191101175541%2C20191108173246%2C20191108173446%2C20191207153024%2C20191217150609%2C20191217152940%2C20191217153143%2C20191217171150%2C20191217171711%2C20191218150440%2C20191221144215%2C20191221144415%2C20200114130555%2C20200114130755%2C20200120123821%2C20200120124021%2C20200120124222%2C20200120124422%2C20200131115554%2C20200131115755%2C20200131115955%2C20200131120156%2C20200201115538%2C20200201115738%2C20201030175811%2C20201030180011%2C20201128160233%2C20201128160259%2C20201128160329%2C20210131114646%2C20210131114748%2C20210131114830%2C20210131114856%2C20210131114924%2C20210131114955%29",
+    "sha256": "78b0ce8da2edd603edde4810f5862cb690debb0d6f969c206e3bf84f08d953d7",
+    "sorted_sha256": "2136bafa8880124f8233c610fb5440e66f2fce9049fe317191b9b5c380ddda44",
+    "bytes": 28783
+  },
+  {
+    "name": "fieldhdr.csv",
+    "url": "https://api.skymapper.nci.org.au/public/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+%2A+FROM+dr4.images+WHERE+image_id+IN+%2820171123173307%2C20171125172539%2C20171125172739%2C20180105132424%2C20180105132449%2C20180105132514%2C20180105132544%2C20180108131044%2C20180108131135%2C20180108131205%2C20180110130218%2C20180110130242%2C20180110130307%2C20180110130337%2C20180117123522%2C20180117123547%2C20180117123612%2C20180117123642%2C20180118123131%2C20180118123200%2C20180118123224%2C20180118123258%2C20180120122426%2C20180120122451%2C20180120122516%2C20180120122546%2C20180121122032%2C20180121122057%2C20180121122124%2C20180121122154%2C20180122140726%2C20180122140751%2C20180122140821%2C20180122140851%2C20180213105022%2C20180213105047%2C20180213105112%2C20180213105142%2C20180214104653%2C20180214104723%2C20180215104158%2C20180215104223%2C20180215104248%2C20180215104318%2C20180327093041%2C20180327093109%2C20180327093134%2C20180327093204%2C20180406091732%2C20180406091900%2C20181115165702%2C20181115165727%2C20181115165753%2C20181115165823%2C20181116173137%2C20181116173337%2C20181117172655%2C20181117172855%2C20181117173059%2C20181117173300%2C20181225152519%2C20181225152545%2C20181225152610%2C20181225152641%2C20181228142057%2C20181229140709%2C20181230140517%2C20181230140719%2C20181230141322%2C20181230141523%2C20190124123947%2C20190124124149%2C20191024182246%2C20191031175749%2C20191101174940%2C20191101175140%2C20191101175340%2C20191101175541%2C20191108173246%2C20191108173446%2C20191205163420%2C20191207153024%2C20191217171150%2C20191217171711%2C20191220144059%2C20191220144259%2C20191221144215%2C20191221144415%2C20200114130555%2C20200114130755%2C20200120123821%2C20200120124021%2C20200120124222%2C20200120124422%2C20201030175811%2C20201030180011%2C20201128160206%2C20201128160233%2C20201128160259%2C20201128160329%2C20210131114830%2C20210131114856%2C20210131114924%2C20210131114955%29",
+    "sha256": "742e7247c0e573acd1bfd462de3981fb2a337dcbdabd7cf9af8de0884da29d72",
+    "sorted_sha256": "50c85d07627ce8a19f906c2e731e65f53fef83e7b15c35545eb204ee39156e39",
+    "bytes": 22360
+  },
+  {
+    "name": "warps.txt",
+    "url": "https://ps1images.stsci.edu/cgi-bin/ps1filenames.py?ra=92.0301165&dec=0.7034401&filters=grizy&type=warp",
+    "sha256": "45461cc1c57accb4bcdf00cfc54aab22576c01a476e6494d04d927a417c64df9",
+    "sorted_sha256": "23fdf99802a8b940a7974d7ffd843e3d1f12d2549007ed35b845ec7f34275839",
+    "bytes": 16690
+  },
+  {
+    "name": "ptf_lightcurves-A.csv",
+    "url": "https://irsa.ipac.caltech.edu/TAP/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+1000+%2A+FROM+ptf_lightcurves+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C92.03011652485442%2C0.703440109781399%2C0.0005555556%29%29",
+    "sha256": "e4ccdefde8e0768d85e2e70ab997c79418cbc234e8a22a936af58997829d0f47",
+    "sorted_sha256": "38029bb19ea1028ddf486a6145d3289ac9885795651eb9fe087ea83a56e1340c",
+    "bytes": 2582
+  },
+  {
+    "name": "ptf_sources-A-g.txt",
+    "url": "https://irsa.ipac.caltech.edu/cgi-bin/Gator/nph-query?catalog=ptf_sources&spatial=Cone&objstr=92.03011652485442+0.703440109781399&radius=2&radunits=arcsec&outfmt=1",
+    "sha256": "012413d457ff7af0648a0372d08e8e3063c70e93afc73dc728958a03fa14cc25",
+    "sorted_sha256": "f7e41e3b24b75e7220910cb8c449e23adce08a94fd5edb9ecdc9c082e380ab15",
+    "bytes": 9685
+  },
+  {
+    "name": "field-g.csv",
+    "url": "https://api.skymapper.nci.org.au/public/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+40000+object_id%2Cimage_id%2Cccd%2Cfilter%2Cra_img%2Cdecl_img%2Cx_img%2Cy_img%2Cmag_psf%2Ce_mag_psf%2Cflags%2Cnimaflags%2Cimg_qual%2Cmag_apc04+FROM+dr4.photometry+WHERE+filter%3D%27g%27+AND+mag_psf+BETWEEN+12+AND+19+AND+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra_img%2Cdecl_img%29%2CCIRCLE%28%27ICRS%27%2C92.030116525%2C0.703440110%2C0.08333333333%29%29",
+    "sha256": "61726d487aaa5fd4522f91fc6daa7a3f7506189dcfe7f2bc7d07d83db2773fdd",
+    "sorted_sha256": "7be17d59a6e3534f70590719880e745556a9aaca9594781071bca06450514f1c",
+    "bytes": 368402
+  },
+  {
+    "name": "field-r.csv",
+    "url": "https://api.skymapper.nci.org.au/public/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+40000+object_id%2Cimage_id%2Cccd%2Cfilter%2Cra_img%2Cdecl_img%2Cx_img%2Cy_img%2Cmag_psf%2Ce_mag_psf%2Cflags%2Cnimaflags%2Cimg_qual%2Cmag_apc04+FROM+dr4.photometry+WHERE+filter%3D%27r%27+AND+mag_psf+BETWEEN+12+AND+19+AND+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra_img%2Cdecl_img%29%2CCIRCLE%28%27ICRS%27%2C92.030116525%2C0.703440110%2C0.08333333333%29%29",
+    "sha256": "836e96007349462056484e09883d56d9ca51afac69655433c9f9eadd06e15c6e",
+    "sorted_sha256": "86ac3be3104cd1e3bf4dae88905f01d4656c1dc245b70d43ce9b390e8ab0b2c7",
+    "bytes": 454673
+  },
+  {
+    "name": "field-i.csv",
+    "url": "https://api.skymapper.nci.org.au/public/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+40000+object_id%2Cimage_id%2Cccd%2Cfilter%2Cra_img%2Cdecl_img%2Cx_img%2Cy_img%2Cmag_psf%2Ce_mag_psf%2Cflags%2Cnimaflags%2Cimg_qual%2Cmag_apc04+FROM+dr4.photometry+WHERE+filter%3D%27i%27+AND+mag_psf+BETWEEN+12+AND+19+AND+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra_img%2Cdecl_img%29%2CCIRCLE%28%27ICRS%27%2C92.030116525%2C0.703440110%2C0.08333333333%29%29",
+    "sha256": "be0d178ce729b0154ea199d6711835db024d33583e7a45bf9514e300ed6a6d83",
+    "sorted_sha256": "d5ca9b71f3968feb5f161c8af66ba5ddac81a058fb1edb7dc29e2c4c60624354",
+    "bytes": 646728
+  },
+  {
+    "name": "field-z.csv",
+    "url": "https://api.skymapper.nci.org.au/public/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+40000+object_id%2Cimage_id%2Cccd%2Cfilter%2Cra_img%2Cdecl_img%2Cx_img%2Cy_img%2Cmag_psf%2Ce_mag_psf%2Cflags%2Cnimaflags%2Cimg_qual%2Cmag_apc04+FROM+dr4.photometry+WHERE+filter%3D%27z%27+AND+mag_psf+BETWEEN+12+AND+19+AND+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra_img%2Cdecl_img%29%2CCIRCLE%28%27ICRS%27%2C92.030116525%2C0.703440110%2C0.08333333333%29%29",
+    "sha256": "4b95369a77d432d53c7c473568b5b00fba595f1095ecea4fd55c644a6ebfc62e",
+    "sorted_sha256": "e76a3a989e90607d86aa8d0226193b4a12a0583bc7a8faa81f74e0e8dc7449e9",
+    "bytes": 651882
+  },
+  {
+    "name": "A-mean.csv",
+    "url": "https://catalogs.mast.stsci.edu/api/v0.1/panstarrs/dr2/mean.csv?ra=92.03011652485442&dec=0.703440109781399&radius=0.0005555555555555556",
+    "sha256": "c9febf28a18f633160442173920ec66470bf6cfa079f794db7574ac4981cffa2",
+    "sorted_sha256": "a83edf3e96dfbe1c4ed261e6cc0222baa7392f9113da275c5473fee36f6750be",
+    "bytes": 3423
+  },
+  {
+    "name": "A-region.csv",
+    "url": "https://catalogs.mast.stsci.edu/api/v0.1/panstarrs/dr2/detection.csv?ra=92.03011652485442&dec=0.703440109781399&radius=0.0005555555555555556&pagesize=1500",
+    "sha256": "0eadaf560329c658d8b03e676e1ff33bdd3de0f2d3abf579a5ec8d2f81ac290f",
+    "sorted_sha256": "e91327542604d7712d303c6af46c9b4996a47613e0338756f08125c5f3dbf68d",
+    "bytes": 92865
+  },
+  {
+    "name": "A-visits.csv",
+    "url": "https://catalogs.mast.stsci.edu/api/v0.1/panstarrs/dr2/detection.csv?objID=108840920301264596&pagesize=500",
+    "sha256": "6fb0f1c1ba3d3e9b83da5ec125560bf7b200c5388110c3c413e88a31e396530c",
+    "sorted_sha256": "18a4fccc377f91cf099bbf567178fc6814819ff44a96327e9caf0dc76dcd3bce",
+    "bytes": 90924
+  },
+  {
+    "name": "B-mean.csv",
+    "url": "https://catalogs.mast.stsci.edu/api/v0.1/panstarrs/dr2/mean.csv?ra=92.03571669071134&dec=0.7104271061354727&radius=0.0005555555555555556",
+    "sha256": "67e6b33bb0c51d5e1f962cde5f6b01c95a10b0ef54cf5b7c90dec31bb213ef3a",
+    "sorted_sha256": "a6ce3845f14508d43b3ba7e5ab56014b275e14d74acabd5bb8e7fbabf7cd6336",
+    "bytes": 9492
+  },
+  {
+    "name": "B-region.csv",
+    "url": "https://catalogs.mast.stsci.edu/api/v0.1/panstarrs/dr2/detection.csv?ra=92.03571669071134&dec=0.7104271061354727&radius=0.0005555555555555556&pagesize=1500",
+    "sha256": "4c5f983886127ef826ffeea947a00a07600b0d1dca886f1f235e8737dcba1d7e",
+    "sorted_sha256": "569c6486b50c7c19b4d6a5fba6e25dd842fb0aac632a726620728de258cb8df0",
+    "bytes": 93990
+  },
+  {
+    "name": "B-visits.csv",
+    "url": "https://catalogs.mast.stsci.edu/api/v0.1/panstarrs/dr2/detection.csv?objID=108850920357273360&pagesize=500",
+    "sha256": "1b58bd5b3ebbfb3fb5d092401348791e825ea67c2ea6f21659f8e3dfc8d2cfb2",
+    "sorted_sha256": "5af931cb57a702091ef5abaacc4237e194bbd4b45d5b6d1b668a26ac65a2ab1e",
+    "bytes": 16884
+  },
+  {
+    "name": "C-mean.csv",
+    "url": "https://catalogs.mast.stsci.edu/api/v0.1/panstarrs/dr2/mean.csv?ra=92.01692360149984&dec=0.693595088565117&radius=0.0005555555555555556",
+    "sha256": "c2d845182cd28c4be9c554dba4fe050b897f3880eed58ca467fb52352caee4c7",
+    "sorted_sha256": "f2ae103c28b0f6a0d8b5643cfae5aa8a889fa409c547a0554952f564662ecc3f",
+    "bytes": 5391
+  },
+  {
+    "name": "C-region.csv",
+    "url": "https://catalogs.mast.stsci.edu/api/v0.1/panstarrs/dr2/detection.csv?ra=92.01692360149984&dec=0.693595088565117&radius=0.0005555555555555556&pagesize=1500",
+    "sha256": "04070f73b7939b4460440235d80600453a1badbff2d4d964ac9e01bf49ccfa00",
+    "sorted_sha256": "2400934eca4eaf2bbe2f66a23d46394f009e68783d48ba6273a9a61a621cbb45",
+    "bytes": 89877
+  },
+  {
+    "name": "C-visits.csv",
+    "url": "https://catalogs.mast.stsci.edu/api/v0.1/panstarrs/dr2/detection.csv?objID=108830920169252795&pagesize=500",
+    "sha256": "4704495680e5390454439e24c3f3be3bae12b809ca3ba9c4b940fde8a52719e5",
+    "sorted_sha256": "5f14ba8ef39dab70c1b191d8c44422ee49c8e96b72ee645fd21146a8419ddc6e",
+    "bytes": 87821
+  },
+  {
+    "name": "D-mean.csv",
+    "url": "https://catalogs.mast.stsci.edu/api/v0.1/panstarrs/dr2/mean.csv?ra=92.0568070749922&dec=0.6956591794351316&radius=0.0005555555555555556",
+    "sha256": "35ad957dea688b1240dcfbee67a3f8002763a2cf4e3dfd4fdf87c1f1a2c58297",
+    "sorted_sha256": "340521862a7757f3ef9c4e09d28f7cbdc68defe690abaefc25530db960ca1e5d",
+    "bytes": 5475
+  },
+  {
+    "name": "D-region.csv",
+    "url": "https://catalogs.mast.stsci.edu/api/v0.1/panstarrs/dr2/detection.csv?ra=92.0568070749922&dec=0.6956591794351316&radius=0.0005555555555555556&pagesize=1500",
+    "sha256": "335397ea47c0487911edf667d8edf742f490995fe987d089b07c4f9ad95814dc",
+    "sorted_sha256": "6c91bb3494d305e948aa523a0bdbf17b6558a549f6451b11f428bea0e5dd1f0c",
+    "bytes": 71582
+  },
+  {
+    "name": "D-visits.csv",
+    "url": "https://catalogs.mast.stsci.edu/api/v0.1/panstarrs/dr2/detection.csv?objID=108830920568075248&pagesize=500",
+    "sha256": "534def6592646b94f528325b852e3b87853cbf722c1094f0b3b5ca65fcd79785",
+    "sorted_sha256": "e2b008ad6a6a7f3982752711ddf96a73ee42868752fac3cd96a7d0d4fb6800d5",
+    "bytes": 68111
+  },
+  {
+    "name": "dr4.photometry-sky-A.csv",
+    "url": "https://api.skymapper.nci.org.au/public/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+1000+%2A+FROM+dr4.photometry+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra_img%2Cdecl_img%29%2CCIRCLE%28%27ICRS%27%2C92.03011652485442%2C0.703440109781399%2C0.0005555556%29%29",
+    "sha256": "6db423b89f4c2fc46a14b7c3699acd8b9df1cb0b7b5b4084cc9020e8b916cbaf",
+    "sorted_sha256": "175ac70a9b0317eda1aebe2c8d2b60293efcbd97b0415676954e013133d486b9",
+    "bytes": 62731
+  },
+  {
+    "name": "dr4.photometry-sky-B.csv",
+    "url": "https://api.skymapper.nci.org.au/public/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+1000+%2A+FROM+dr4.photometry+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra_img%2Cdecl_img%29%2CCIRCLE%28%27ICRS%27%2C92.03571669071134%2C0.7104271061354727%2C0.0005555556%29%29",
+    "sha256": "591593ae22d8a2a061d9a47672a499d01d8f92891be13c3439e20262aa35ac5a",
+    "sorted_sha256": "b2934edeb5dea543dbd25cf0a888c03a316ec3ba766ccca1062111b4f043aff5",
+    "bytes": 82689
+  },
+  {
+    "name": "dr4.photometry-sky-C.csv",
+    "url": "https://api.skymapper.nci.org.au/public/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+1000+%2A+FROM+dr4.photometry+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra_img%2Cdecl_img%29%2CCIRCLE%28%27ICRS%27%2C92.01692360149984%2C0.693595088565117%2C0.0005555556%29%29",
+    "sha256": "57dc0b3d4056ae5063721bab4dc87f22a310406b78dc4e27c1df6c792e130409",
+    "sorted_sha256": "3db978fb27fe8e820b99b6394a39904a3c0ea0ea50d9fadc19179de4d74ee59b",
+    "bytes": 55725
+  },
+  {
+    "name": "dr4.photometry-sky-D.csv",
+    "url": "https://api.skymapper.nci.org.au/public/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+1000+%2A+FROM+dr4.photometry+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra_img%2Cdecl_img%29%2CCIRCLE%28%27ICRS%27%2C92.0568070749922%2C0.6956591794351316%2C0.0005555556%29%29",
+    "sha256": "9dcc17af67a370cb1e470e7b91dca8eeacab25ba6f70b2082f62f79a0572f251",
+    "sorted_sha256": "97c502255a418d1b424f4189399e4ddf558c339d1c815af13cbc2986eaa1715e",
+    "bytes": 54515
+  },
+  {
+    "name": "cut/20171125172539-20_fits.fits",
+    "url": "https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20171125172539-20&format=fits&pos=92.0301165,0.7034401&size=0.035,0.035",
+    "sha256": "7daecc6cf8ef4c424c022d01b9da767d5b44a82a8bc39fa7f3c15d231c215158",
+    "sorted_sha256": "d5abf7c4e2fbf2442261b87615c45e290a683ed94ab4b14f6556223c1769e2a5",
+    "bytes": 135360
+  },
+  {
+    "name": "cut/20171125172539-20_mask.fits",
+    "url": "https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20171125172539-20&format=mask&pos=92.0301165,0.7034401&size=0.035,0.035",
+    "sha256": "17297afa56bf403c3eba00329a3044bd30a27c0640fc775a05a04068829ccd5e",
+    "sorted_sha256": "96f8a594664449a264b3f92506213501ce075523e5875ff4d7d6dbe80844e799",
+    "bytes": 66240
+  },
+  {
+    "name": "cut/20171125172739-20_fits.fits",
+    "url": "https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20171125172739-20&format=fits&pos=92.0301165,0.7034401&size=0.035,0.035",
+    "sha256": "5eb40f8bc7be7dc824ba1c172cf4416ef081dc11df664f0800fa6fafe83f469e",
+    "sorted_sha256": "3fdb9af5d43e20a5f4541a1a82286ce4aaa3508670baed36e660b19b946c0fde",
+    "bytes": 135360
+  },
+  {
+    "name": "cut/20171125172739-20_mask.fits",
+    "url": "https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20171125172739-20&format=mask&pos=92.0301165,0.7034401&size=0.035,0.035",
+    "sha256": "b2f068a65d8ac8419d0717ad4e2eecfda0dbee49f7ac8fd1e8af94a7a0767122",
+    "sorted_sha256": "0177c8c30a6e99f38086aca377f863028ca9cbed97e5b11e8b81a0ce97dab706",
+    "bytes": 66240
+  },
+  {
+    "name": "cut/20180122140726-24_fits.fits",
+    "url": "https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20180122140726-24&format=fits&pos=92.0301165,0.7034401&size=0.035,0.035",
+    "sha256": "740876145b40468901136cc5ef2d0ff0d9eb75a5bd780b094e1cccf4f6fe87f1",
+    "sorted_sha256": "de921ba5269d39e6178fc75ae78b77eaae910f67e952d3a110cd110dbfee4a93",
+    "bytes": 146880
+  },
+  {
+    "name": "cut/20180122140726-24_mask.fits",
+    "url": "https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20180122140726-24&format=mask&pos=92.0301165,0.7034401&size=0.035,0.035",
+    "sha256": "b6a0058430ea55e3c44794cc868254e21186720dfe3f51fd7e8ac5538285f395",
+    "sorted_sha256": "03351d97174a6ce7a8b0f7b6a55ed8f0a2153b818c3c14e82d39b9965a5c2611",
+    "bytes": 72000
+  },
+  {
+    "name": "cut/20180122140751-24_fits.fits",
+    "url": "https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20180122140751-24&format=fits&pos=92.0301165,0.7034401&size=0.035,0.035",
+    "sha256": "a3da6b9ab3842bd34ad919f523903bf82937b66bf283b8ffbaeb3a134f713256",
+    "sorted_sha256": "698aa8315ae02f35241d570e9dd5cc3f15e7e7ea502bec91742f766bde212e6d",
+    "bytes": 146880
+  },
+  {
+    "name": "cut/20180122140751-24_mask.fits",
+    "url": "https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20180122140751-24&format=mask&pos=92.0301165,0.7034401&size=0.035,0.035",
+    "sha256": "53b4a645c3467fd1b2304477aeb3af878c99bdb0fb4f98e7dc506a2fc7ab9d0a",
+    "sorted_sha256": "4a2555c645d61e011e6dffcb10e75783c112848e730ca3bdcb65d31b2e31493d",
+    "bytes": 72000
+  },
+  {
+    "name": "cut/20180122140821-24_fits.fits",
+    "url": "https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20180122140821-24&format=fits&pos=92.0301165,0.7034401&size=0.035,0.035",
+    "sha256": "9f1a2a2473dd7d9bb9068202ec7727544cfe0ef5c5d9d91bb64e9ca7bff55c21",
+    "sorted_sha256": "145041d26d8992b7f10d816aa9d604c8b3733a2498bba536c439714c714ed9ab",
+    "bytes": 146880
+  },
+  {
+    "name": "cut/20180122140821-24_mask.fits",
+    "url": "https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20180122140821-24&format=mask&pos=92.0301165,0.7034401&size=0.035,0.035",
+    "sha256": "2a6d0b1760c8ae8151aac60aad34571cacdbea595dcb12cf79d2bbc9c812b93a",
+    "sorted_sha256": "870b890d0dbdf944872147b01e99cd232124f070f7fa1979c384561f52991234",
+    "bytes": 72000
+  },
+  {
+    "name": "cut/20180122140851-24_fits.fits",
+    "url": "https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20180122140851-24&format=fits&pos=92.0301165,0.7034401&size=0.035,0.035",
+    "sha256": "61eb3bc97d1227597d00c453ea57f6403ea62ad2230ae258ac9625b26261050f",
+    "sorted_sha256": "11c400e452eaae7ad0b7fbf7e2a26a03c4bc37120e7285e1ea5870f0b9eb8477",
+    "bytes": 146880
+  },
+  {
+    "name": "cut/20180122140851-24_mask.fits",
+    "url": "https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20180122140851-24&format=mask&pos=92.0301165,0.7034401&size=0.035,0.035",
+    "sha256": "552bebafc3bfbb95eafdfe08bb59d509c144d0bdda7099c23adbefd53cddd18c",
+    "sorted_sha256": "35ab981ec873a2ae7fd3f390a0470b54a3b6140594a85ce28693087bb1088bc7",
+    "bytes": 72000
+  },
+  {
+    "name": "cut/20180214104653-24_fits.fits",
+    "url": "https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20180214104653-24&format=fits&pos=92.0301165,0.7034401&size=0.035,0.035",
+    "sha256": "7e4fb073a0811d976f5b72ddd1edeea21b7c359bb84060f9a185c3dec7217a34",
+    "sorted_sha256": "a0f8ce834a038c1ea147fb51ef357b366780a2a4b51ffd3be09798f4bd41e06e",
+    "bytes": 95040
+  },
+  {
+    "name": "cut/20180214104653-24_mask.fits",
+    "url": "https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20180214104653-24&format=mask&pos=92.0301165,0.7034401&size=0.035,0.035",
+    "sha256": "d522f0867b81c5601e144a625bac2104162e717e0ceb3ddc9032ae55ed93dcb2",
+    "sorted_sha256": "385aab8e4a1ca200525c309be18a48f57879ea114c56739f0026bf27584a906f",
+    "bytes": 46080
+  },
+  {
+    "name": "cut/20180214104723-24_fits.fits",
+    "url": "https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20180214104723-24&format=fits&pos=92.0301165,0.7034401&size=0.035,0.035",
+    "sha256": "25cc75d8519eec79eb9be6fe716c182f7f169e72bc365a75f5814837457acff1",
+    "sorted_sha256": "1ac88f14eb7e6d3bac1326a7991a82984b784e6cd63dd3f0e757373f3de1c9fc",
+    "bytes": 95040
+  },
+  {
+    "name": "cut/20180214104723-24_mask.fits",
+    "url": "https://api.skymapper.nci.org.au/public/siap/dr4/get_image?image=20180214104723-24&format=mask&pos=92.0301165,0.7034401&size=0.035,0.035",
+    "sha256": "49e1580901d2645e7cfe180c46380ac5cd2f063ea80a6d0c3fd4a10ba4c40725",
+    "sorted_sha256": "7a63dd359f0470f95de659a53daace6074670d5b08b2146fbfe2bf730cae302e",
+    "bytes": 46080
+  }
+]

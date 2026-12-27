@@ -1,0 +1,6 @@
+selection,n,three_faintest_frames,largest_abs_offset_min
+primary,287,80194a_108 75189b_179 69037a_83,20.141
+NEOWISE only,258,80194a_108 75189b_179 69037a_83,20.141
+match within 0.5 arcsec,280,80194a_108 75189b_179 69037a_83,20.141
+profile chi2 <= 2,274,80194a_108 75189b_179 69037a_83,20.141
+no quality cuts,315,48257r_78 80194a_108 80209a_84,12494.295

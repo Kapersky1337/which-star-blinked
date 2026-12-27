@@ -1,0 +1,5 @@
+# Handling holes in the images
+
+The first masks reveal holes near several stars. Documented after looking at quality, frame limits and positions, before extracting any aperture or difference signal. Keep every image. For the primary measurement use finite intensity pixels. Skip an aperture if missing pixels would account for more than 10% of a centered Gaussian of 0.95 pixel sigma integrated over pixels within that weighted aperture. Correct the observed sum for this estimated missing fraction. Never treat a missing pixel as zero flux. Require 50 finite sky pixels and full geometric coverage to radius 8.
+
+Also report the strict result with all nonzero mask values excluded and a separate test with no missing or flagged aperture pixels at all. Keep results with fewer than three reference frames out of comparisons. Use the 0.95 pixel Gaussian with a free planar background within 4 pixels for the profile check. Also check a second sky annulus at 4 to 6 pixels. Test the effect of a possible bright B wing by dropping the half of the sky annulus facing B. Report every case where comparison data are insufficient.

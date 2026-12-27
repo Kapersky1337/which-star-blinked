@@ -6,6 +6,14 @@
 
 One faint star lost about a third of its red light in a Palomar exposure. Three red dips in the neighborhood of TIC 232274485 localize near **TIC 232274475**, a much fainter star 32 arcseconds southwest. The aim is to test whether the same star fades again at a predicted time. The suggested pairing of two dips in a possible eccentric binary remains unconfirmed.
 
+## Rewind 205 cycles
+
+[Search the ground observations](https://kapersky1337.github.io/which-star-blinked/rewind.html). In a scan of 739,841 trial periods from 2 to 60 days, the strongest peak for A in ASAS-SN falls near 20.157 days. Both reductions of the same survey agree. The brighter neighbor peaks elsewhere. The [search](research/sweep/) used no TESS dates. I knew the TESS result when I designed it. With the TESS dates restored, [14 of 15 deep windows](research/skypatrol/) show less light than usual at A. September 14, 2022 is the exception.
+
+Three [infrared readings](research/wise/) stand out on the earlier clock. A [check of the original images](research/infrared/) finds less light at A in the same exposures. Two [SkyMapper nights](research/skymapper/) before TESS also show lower readings in both i and z. The evidence is sparse. The data include flagged observations and negative results. None of these results establishes the orbit or priority.
+
+[Can you hide a star?](https://kapersky1337.github.io/which-star-blinked/hide.html) Rotate a hypothetical source through the three Gaia scans. [Positions during the dips](research/motion/) show no unusual displacement, but the scans leave a poorly measured direction.
+
 ## December 28 update
 
 [Two dips. The same four pixels.](https://kapersky1337.github.io/which-star-blinked/december.html) The earlier clock placed both December events in an additional TESS sector. Both show up near the fainter star. Explore the effect of flagged frames and [reproduce the measurements](research/december/). The planned January TESS pointing misses this field.
@@ -56,7 +64,7 @@ python research/replay.py
 
 The replay downloads the 25 public IRSA science cutouts and checks them against the [source manifest](research/frames/sources.csv). It uses fixed Gaia coordinates, median sky and fractional apertures, regenerates the plotted detector grids, reruns the centroid checks and fits the reduced TESS time series in [profiles.json](research/orbit/profiles.json). [Input FITS records](research/orbit/sources.json) document the original TESS products. Archive updates may change hashes. The catalog comparison uses the two catalog links above, saved in research/orbit/catalogs with the filenames given in [counts.py](research/orbit/counts.py). Run that script from research/orbit. The initial results are in [comparison.json](research/orbit/comparison.json).
 
-To rebuild the interactive after running the replay, install the dependencies in web with npm and run `python build.py` there. The site uses local fonts. It does not collect observer locations.
+To rebuild the interactive after running the replay, install the dependencies in web with npm and run `python build.py` there. To regenerate rewind.html and hide.html from the released measurements, run `python build.py` in web/sweep and web/motion after installing the web dependencies. The site uses local fonts. It does not collect observer locations.
 
 ## Sources and credit
 
