@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Zeel Patel//TIC 232274475//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:tic232274475-20270103@kapersky1337.github.io
+DTSTAMP:20261227T200000Z
+DTSTART:20270103T135500Z
+DTEND:20270103T175500Z
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SUMMARY:TIC 232274475 possible eclipse | minimum search
+URL:https://kapersky1337.github.io/which-star-blinked/#observe
+DESCRIPTION:Predicted minimum about 15:56 UTC. Timing can drift.\nFull
+  campaign 10:25 to 21:25 UTC. Local visibility varies.\nRA 06h08m07.23s
+  Dec +00d42m12.4s.\nhttps://kapersky1337.github.io/which-star-blinked/
+END:VEVENT
+END:VCALENDAR

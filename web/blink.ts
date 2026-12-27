@@ -84,7 +84,7 @@ function render(){
     <span class="block bg-[#0a0e16]"><canvas width="340" height="340" class="block w-full max-w-[184px] mx-auto" aria-hidden="true"></canvas></span>
     <span class="block px-0.5 sm:px-6 pt-2">${graph(v)}</span>
     <span class="block text-center tabular-nums font-medium text-[#d5f59e] text-base sm:text-xl pb-3">${Math.round(v[2])}%</span>`,()=>{choice=s;});
-  b.setAttribute('aria-label','Choose star '+(i+1)+', five visits at '+v.map(z=>Math.round(z)).join(', ')+' percent of baseline');
+  b.setAttribute('aria-label',(active?'✓ ':'')+'Star '+(i+1)+' '+Math.round(v[2])+'%. Five visits at '+v.map(z=>Math.round(z)).join(', ')+' percent of baseline');
   b.setAttribute('aria-pressed',String(s===choice));
   paint(b.querySelector('canvas')!,selected.stars[s]);
  }

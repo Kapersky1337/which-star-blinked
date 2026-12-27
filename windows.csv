@@ -1,0 +1,9 @@
+area,lat,lon,time_zone,start_UTC_Jan3,end_UTC_Jan3,local_start,local_end,local_predicted_min,target_altitude_at_predicted_min_deg
+Brisbane,-27.47,153.03,Australia/Brisbane,10:25,16:46,Jan 3 20:25,Jan 4 02:46,Jan 4 01:56,40.3
+Taipei,25.04,121.56,Asia/Taipei,11:25,18:58,Jan 3 19:25,Jan 4 02:58,Jan 3 23:56,63.4
+Perth,-31.95,115.86,Australia/Perth,13:06,19:06,Jan 3 21:06,Jan 4 03:06,Jan 3 23:56,56.9
+Chiang Mai,18.79,98.98,Asia/Bangkok,12:49,20:34,Jan 3 19:49,Jan 4 03:34,Jan 3 22:56,68.8
+Bengaluru,12.97,77.59,Asia/Kolkata,14:11,21:25,Jan 3 19:41,Jan 4 02:55,Jan 3 21:26,55.3
+Ahmedabad,23.02,72.57,Asia/Kolkata,14:38,21:25,Jan 3 20:08,Jan 4 02:55,Jan 3 21:26,47.1
+Abu Dhabi,24.45,54.38,Asia/Dubai,15:52,21:25,Jan 3 19:52,Jan 4 01:25,Jan 3 19:56,31.0
+Cape Town,-33.92,18.42,Africa/Johannesburg,19:45,21:25,Jan 3 21:45,Jan 3 23:25,Jan 3 17:56,-2.0

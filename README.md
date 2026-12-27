@@ -15,6 +15,10 @@ The provisional center is **January 3, 2027 at 15:56 UTC**. The most useful cont
 - [Offer a time window or share a public report](https://github.com/Kapersky1337/which-star-blinked/issues). Include a UTC interval and filter. State whether you are offering coverage or reporting a completed sequence. Avoid private details, precise locations and proprietary data. Flat light curves are useful. Keep the original images and calibration files.
 - A shallower dip is predicted January 1 at 00:26 UTC. The star will be close to the horizon in Ahmedabad at that time. The [visibility planner](https://kapersky1337.github.io/which-star-blinked/visibility.html) covers both dates.
 
+[Local windows for eight cities](windows.csv) · [Download DS9 markers](field.reg) · [Minimum search calendar](minimum.ics)
+
+The circles in the DS9 overlay identify four stars. Choose apertures based on the seeing and sampling. The optional calendar event is tentative, has no alarm and spans the minimum search only. The site windows sample geometric visibility at one-minute intervals with the star at least 30° up and the Sun at least 18° down. They make no assumptions about scheduling or weather.
+
 ## What the data support
 
 A TESS timing rule picked out the three faintest red and two faintest green measurements among 634 accepted ZTF points across three nights. The ranking is retrospective. Green has fewer than the three planned observations per band. [Move the timing windows](https://kapersky1337.github.io/which-star-blinked/timing.html) or [read the original selection note](timing.pdf). Its four-hour selection interval was an archival search width. For actual observing allow about six hours plus baseline and timing drift.
