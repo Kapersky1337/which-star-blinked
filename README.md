@@ -1,6 +1,6 @@
 # Which star blinked?
 
-**Zeel Patel · Ahmedabad · 28 December 2026**
+**Zeel Patel, a researcher · 28 December 2026**
 
 [Try the telescope data](https://kapersky1337.github.io/which-star-blinked/) · [Check your sky](https://kapersky1337.github.io/which-star-blinked/visibility.html) · [Field guide](guide.pdf) · [Orbit and caveats](orbit.pdf)
 
