@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Two hours apart | A star fades over Palomar</title>
+<meta name="author" content="Zeel Patel, a researcher">
+<meta name="description" content="Compare two telescope images taken two hours apart. The same star is about a third fainter in both. Look again five cycles later.">
+<meta name="theme-color" content="#0c1319">
+<style>__STYLE__</style>
+</head>
+<body class="m-0 bg-[#0c1319] font-[DM,sans-serif] text-[#f6f4ec] antialiased selection:bg-[#daf5a6] selection:text-[#0c1319]">
+<main class="mx-auto max-w-[1152px] px-4 sm:px-8 pb-10">
+<header class="flex items-center justify-between gap-3 border-b border-white/15 py-5 sm:py-6 text-xs sm:text-sm">
+<a class="font-medium text-[#dcf4ac] hover:underline" href="https://kapersky1337.github.io/which-star-blinked/">← Which star blinked?</a>
+<span class="text-right text-[#c1cbd1]">Zeel Patel, a researcher</span>
+</header>
+<div class="grid gap-6 pt-8 sm:pt-12 md:grid-cols-[1.15fr_1fr] md:items-end md:gap-8">
+<div><p class="text-[11px] font-medium uppercase tracking-[.18em] text-[#c2cdd4]">Palomar Observatory · 6 November 2025</p>
+<h1 class="mt-3 font-[IS,serif] text-[clamp(3.6rem,8vw,6.75rem)] leading-[.98] tracking-[-.04em]">Two hours <em class="text-[#dcf4ac]">apart.</em></h1></div>
+<p class="max-w-[35rem] pb-1 text-lg leading-snug text-[#e0e6ea] sm:text-xl">Palomar looked twice. In both exposures, the same star was about a third fainter than usual. Five cycles later, the telescope caught it again.</p>
+</div>
+<section aria-label="Compare exposures" class="mt-7 sm:mt-10">
+<div class="grid grid-cols-2 min-[680px]:grid-cols-4 gap-2" id="dates" role="group" aria-label="Select an exposure"></div>
+<div class="mt-4 rounded-lg bg-[#162129] ring-1 ring-inset ring-white/10 overflow-hidden">
+<div class="grid gap-5 px-4 py-5 sm:p-7 md:grid-cols-[1fr_2.25fr] md:items-center">
+<div class="flex gap-3 items-center justify-between md:block">
+<div aria-live="polite" aria-atomic="true"><p id="number" class="tabular-nums text-5xl tracking-[-.065em] text-[#dcf4ac] sm:text-6xl lg:text-7xl"></p>
+<p id="kind" class="mt-1 text-sm text-[#e3ebef]"></p></div>
+<div class="text-right md:mt-6 md:text-left"><p class="font-medium tabular-nums text-sm sm:text-base" id="clock"></p>
+<p id="phase" class="mt-1 text-xs text-[#c5d0d7] sm:text-sm"></p></div></div>
+<div><div class="grid grid-cols-3 gap-1 sm:gap-2">
+<figure><canvas aria-label="Reference image of the target" role="img" width="412" height="412" class="block w-full rounded bg-[#0c1319]"></canvas><figcaption class="mt-2 text-center text-xs sm:text-sm">Reference</figcaption></figure>
+<figure><canvas aria-label="Image of the target during the predicted dip" role="img" width="412" height="412" class="block w-full rounded bg-[#0c1319]"></canvas><figcaption class="mt-2 text-center text-xs sm:text-sm">During dip</figcaption></figure>
+<figure><canvas aria-label="Reference minus dip, with missing light concentrated at center" role="img" width="412" height="412" class="block w-full rounded bg-[#0c1319]"></canvas><figcaption class="mt-2 text-center text-xs sm:text-sm">Missing light</figcaption></figure></div></div>
+</div>
+<div class="flex flex-wrap items-center justify-between gap-3 border-t border-white/10 px-4 py-3 sm:px-7 text-[13px] text-[#d9e1e5]">
+<label class="inline-flex min-h-9 items-center gap-2 cursor-pointer"><input id="marker" type="checkbox" class="size-4 accent-[#dcf4ac]" checked>Mark the target</label>
+<span>North up · East left · 24″ across</span>
+</div></div>
+<p class="mt-3 max-w-4xl text-sm leading-relaxed text-[#bbc9d2]" id="caption"></p>
+<noscript>Enable JavaScript for the images. The November exposures showed decreases of 33.2% and 30.6%. On February 15, 2026 the decrease was 31.4%. The method and source measurements are linked below.</noscript>
+</section>
+<div class="grid gap-9 mt-10 border-t border-white/15 pt-8 md:grid-cols-2 md:gap-14">
+<section>
+<h2 class="font-[IS,serif] text-[2.25rem] leading-none tracking-tight">Do the neighbors agree?</h2>
+<p class="mt-4 leading-relaxed text-[#d9e2e7]">Each bar compares the target with one nearby star in the same exposure. The short bars compare those neighbors with each other. Choose a reference star to check the percentage above.</p>
+<div class="mt-4 flex flex-wrap gap-2" id="choices" role="group" aria-label="Compare the target with"></div>
+<div class="mt-6 space-y-3" id="pairs"></div>
+<p class="mt-4 text-sm leading-relaxed text-[#c1cbd1]">Each value is the change in the first star’s light relative to the second, compared with four nearby dates. The center line marks zero change. A shorter leftward bar means a smaller loss.</p>
+</section>
+<section>
+<h2 class="font-[IS,serif] text-[2.25rem] leading-none tracking-tight">What the camera saw.</h2>
+<div class="mt-4 space-y-4 leading-relaxed text-[#d9e2e7]">
+<p id="explain"></p>
+<p>The panels use the same nonlinear scale. Green highlights missing light and violet marks excess light. They show measurements from telescope images, aligned and matched for blur. The third panel subtracts the second from the first. Its bright center shows where light went missing.</p>
+<p id="offset"></p>
+<p>The bright star 32″ away saturates in these exposures. A closer source hidden inside the target’s image could be responsible.</p>
+</div>
+<details class="mt-5 border-y border-white/15 py-4"><summary class="cursor-pointer font-medium text-[#dcf4ac]">Open the original images and masks</summary>
+<div id="links" class="mt-4 space-y-3 text-sm"></div></details>
+</section></div>
+<section class="mt-12 rounded-lg bg-[#e5e9dc] p-5 text-[#15252a] sm:p-8 md:p-10">
+<div class="grid gap-5 md:grid-cols-[.85fr_1.15fr] md:gap-12"><h2 class="font-[IS,serif] text-[2.7rem] tracking-tight leading-none sm:text-[3.3rem]">The next test is <em>January 3.</em></h2>
+<div><p class="leading-relaxed">The predicted minimum for TIC 232274475 is near <strong>15:56 UTC on January 3, 2027</strong>. The timing can shift. A red sequence near minimum and a comparison on a neighboring night would test whether the same patch of sky fades again.</p>
+<div class="mt-5 flex flex-wrap gap-x-6 gap-y-3 font-medium underline underline-offset-4"><a href="https://kapersky1337.github.io/which-star-blinked/visibility.html">Check your sky ↗</a><a href="https://kapersky1337.github.io/which-star-blinked/guide.pdf">Field guide ↗</a></div>
+</div></div></section>
+<section class="mt-10 max-w-[53rem] leading-relaxed text-[#d9e2e7]">
+<h2 class="font-[IS,serif] text-[2.25rem] leading-none tracking-tight text-white">How I found those nights.</h2>
+<p class="mt-4">I checked 1,072 public Zwicky Transient Facility exposures at this position against a timing rule from NASA’s TESS observations. Eight exposures outside the earlier 634-point light curve fell within about two hours of a predicted deep minimum.</p>
+<p class="mt-3">Four carried archive quality flags. The other four are here. Three green exposures pass the full comparison. The older red exposure loses one comparison star at the detector edge, so it has a separate two-star check. The November readings are samples of one event. The exposures cannot tell us what happened in the two hours between them.</p>
+<p class="mt-3">This retrospective check supports recurrent fading near the target. The cause remains open. The tested timing rule repeats every 20.15665 days.</p>
+<div class="mt-6 flex flex-wrap gap-x-6 gap-y-4 font-medium text-[#dcf4ac] underline underline-offset-4"><a href="https://github.com/Kapersky1337/which-star-blinked/tree/main/research/twice">Methods and replay ↗</a><a href="https://github.com/Kapersky1337/which-star-blinked/blob/main/research/twice/contrast/depths.csv">Measurements ↗</a><a href="https://irsa.ipac.caltech.edu/Missions/ztf.html">ZTF archive ↗</a></div></section>
+<footer class="mt-10 border-t border-white/15 pt-5 text-sm leading-relaxed text-[#bbc9d2]">Zeel Patel, a researcher · Unreviewed analysis with computational assistance<br>Palomar images from ZTF via NASA/IPAC IRSA. Positions from ESA Gaia. Timing from TESS via MAST.</footer>
+</main>
+<script type="application/json" id="data">__DATA__</script><script>__SCRIPT__</script></body></html>

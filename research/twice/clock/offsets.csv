@@ -1,0 +1,11 @@
+time_basis,min_seconds,median_seconds,max_seconds
+obsjd_mid,0.0,0.0,0.0
+obsjd_start,-90.001536,-15.000618,-14.998604
+obsjd_end,14.998604,15.000618,90.001535
+obsdate_mid,-0.003856,0.51864,1.077232
+obsdate_start,-89.3995,-14.483739,-13.921511
+filefracday_mid,-64.986049,-0.501078,0.043215
+filefracday_start,-95.012726,-15.957569,-14.955415
+shutter midpoint (header subset),0.565495,1.022128,1.546792
+original times.csv (634),-90.001784,-15.000662,-14.998188
+original minus start (634),-0.000466,7e-06,0.000449

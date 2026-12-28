@@ -6,6 +6,10 @@
 
 One faint star lost about a third of its red light in a Palomar exposure. Three red dips in the neighborhood of TIC 232274485 localize near **TIC 232274475**, a much fainter star 32 arcseconds southwest. The aim is to test whether the same star fades again at a predicted time. The suggested pairing of two dips in a possible eccentric binary remains unconfirmed.
 
+## Two hours apart
+
+[Compare four more Palomar images](https://kapersky1337.github.io/which-star-blinked/twice.html). On November 6, 2025 two green exposures bracketed the predicted center. The target was 33.2% and 30.6% fainter relative to nearby stars. A third green exposure five cycles later shows a 31.4% loss. An earlier red image supports a separate two-star check because the third comparison sits at the detector edge. [Methods, timing and source images](research/twice/).
+
 ## Could two stars look like one?
 
 [Rotate a hypothetical pair](https://kapersky1337.github.io/which-star-blinked/shape.html) through 66 Gaia visits. The ordinary images vary much less with scan direction than expected for a fixed pair 100 to 300 milliarcseconds apart, if each star contributes at least 30% of the G light and their image profiles match. Closer or fainter companions remain possible. [Methods and limits](research/shape/).

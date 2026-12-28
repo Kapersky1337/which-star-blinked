@@ -1,0 +1,9 @@
+pool,max_center_perturbation_s,period_perturbation_limit_s,expid,event
+all,0,2.0757697,318850194,shallow
+all,30,1.829868,318850194,shallow
+all,60,0.0,67139646,deep
+all,120,0.0,67139646,deep
+extra pool,0,4.4738249,333223706,deep
+extra pool,30,4.2412668,333223706,deep
+extra pool,60,4.0087086,333223706,deep
+extra pool,120,3.5435924,333223706,deep
