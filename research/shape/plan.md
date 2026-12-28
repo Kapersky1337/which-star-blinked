@@ -1,0 +1,11 @@
+# Conditional test using the Gaia image windows
+
+Zeel Patel, a researcher
+
+Local design written after the archive look-up, A file layout and first raw row inspection, before calculating window widths or any A minus reference contrasts. No external preregistration or timestamp.
+
+Question. Would a stationary two-star blend, with each component supplying between 30% and 70% of the ordinary Gaia G flux, leave a measurable scan-angle pattern? A fully disappearing component would need to supply at least the entire lost fraction in the same band. The target's deep losses are measured in red. Matching the fraction in G is an assumption.
+
+Use ESA Gaia DR4 EPOCH_IMAGE for A and the neighboring field stars. Restrict primary measurements to full class 2 AF2 through AF9 one-dimensional windows of 18 along-scan samples, gate 0, successful processing and untruncated acquisitions. Exclude the three earlier shallow Gaia events from the ordinary-image analysis. Compare A against nearby reference stars on the same detector row, strip and telescope within three seconds of onboard time. Begin with C, D and E, also check other nearby stars and the effect of using reference subsets. Some targets will be too faint to get 18 samples. Count eligible windows before interpreting results.
+
+Use the logarithm of Fourier amplitude 1 divided by amplitude 3. A constant sky level drops out, as does flux calibration. A broader image generally gives a larger value. Retain a check with mode 2. Aggregate by median within visit. Use each AGIS transit only once. Model the effect on the same scan angles via the exact Fourier transfer of a hypothetical point pair, assuming equal normalized profile response. Allow an arbitrary constant offset across visits. Compare residual RMS after this offset to the corresponding scatter of the measured differences, leave-one-reference controls, and generous fixed tolerances of 0.05, 0.10, 0.15, 0.20 log units. Explore all position angles in integer degrees through 179 degrees, 1 to 300 mas at 1 or 2 mas steps. Check injected pairs on real samples. Inspect field, gating, color, subpixel, profile and finite-window systematics. No formal false-alarm rate, universal resolution floor, or bound applying to companions of all colors or separations.

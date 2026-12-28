@@ -6,6 +6,12 @@
 
 One faint star lost about a third of its red light in a Palomar exposure. Three red dips in the neighborhood of TIC 232274485 localize near **TIC 232274475**, a much fainter star 32 arcseconds southwest. The aim is to test whether the same star fades again at a predicted time. The suggested pairing of two dips in a possible eccentric binary remains unconfirmed.
 
+## Could two stars look like one?
+
+[Rotate a hypothetical pair](https://kapersky1337.github.io/which-star-blinked/shape.html) through 66 Gaia visits. The ordinary images vary much less with scan direction than expected for a fixed pair 100 to 300 milliarcseconds apart, if each star contributes at least 30% of the G light and their image profiles match. Closer or fainter companions remain possible. [Methods and limits](research/shape/).
+
+[Counting the light directly](research/strips/) in the original Gaia strips gives drops of 11.40%, 14.74% and 5.13% in the same three shallow visits. This checks a different measurement of the same exposures. The smallest drop is sensitive to background estimation.
+
 ## Five looks at a fading star
 
 [Can you erase the fade?](https://kapersky1337.github.io/which-star-blinked/kiso.html) On December 5, 2020, the Tomo-e Gozen survey at Kiso Observatory in Japan caught five readings approaching the predicted shallow minimum. The last two averaged less light than the first two for all 1,378 pairs of selected field stars. Only 904 choices preserved every downward step. These are different ways to check the same five images.

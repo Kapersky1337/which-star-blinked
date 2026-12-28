@@ -1,0 +1,55 @@
+Processing flag words required clear 1
+Maximum error visits.csv 1.6653345369377348e-15
+Visits, strips 66 483
+RMS log12, log13, log14 and real space variance [3.33342747e-03 5.68506801e-03 9.57361264e-03 1.74484817e+02]
+2-angle harmonic amplitudes [1.96370207e-03 6.86431412e-04 4.59992064e-03 5.94402664e+01]
+Axes [ 94.47309504 105.79893044  98.26348753 168.06996039]
+scans, max gap, weakest guaranteed maximum projection, bins of 15 degrees 83 79.859 0.7668 [16 12 13 11  0  0  0  0 12 13  4  2]
+scans, max gap, weakest guaranteed maximum projection, bins of 15 degrees 66 80.264 0.7646 [14 10  6  6  0  0  0  0 12 12  4  2]
+A before removing dips 81
+A plus dips
+Visits, strips 69 505
+RMS log12, log13, log14 and real space variance [3.35526965e-03 5.79750752e-03 9.51654635e-03 1.75728166e+02]
+2-angle harmonic amplitudes [2.05163476e-03 8.86969311e-04 4.30971639e-03 3.15854589e+01]
+Axes [ 93.93178224 100.83869276 102.03593248 172.6884677 ]
+A minus E
+Visits, strips 65 467
+RMS log12, log13, log14 and real space variance [1.62953881e-02 6.68994170e-03 1.62162536e-02 4.55389769e+02]
+2-angle harmonic amplitudes [3.76152925e-03 3.67602789e-04 5.15064738e-03 7.37075817e+01]
+Axes [114.23988622  98.83958321 106.3531161   15.47249894]
+A minus CD
+Visits, strips 26 189
+RMS log12, log13, log14 and real space variance [2.79263932e-03 6.14912320e-03 7.43911979e-03 1.37602260e+02]
+2-angle harmonic amplitudes [1.19160383e-03 1.91693958e-03 3.29539071e-03 4.70723430e+01]
+Axes [144.84451701 162.27166168 142.86072568 159.83750181]
+Processing flag words required clear 2
+Maximum error strict_A.csv 1.7763568394002505e-15
+Visits, strips 65 454
+RMS log12, log13, log14 and real space variance [3.27928915e-03 6.26869614e-03 1.00541228e-02 1.80016424e+02]
+2-angle harmonic amplitudes [1.93777854e-03 1.12042698e-03 5.11753898e-03 4.49078464e+01]
+Axes [ 94.79910574 100.83022978  98.27463274 162.40843438]
+Processing flag words required clear 0
+Visits, strips 66 501
+RMS log12, log13, log14 and real space variance [3.31005156e-03 5.56035421e-03 8.97349071e-03 1.71589276e+02]
+2-angle harmonic amplitudes [1.74984561e-03 6.35581175e-04 3.91035226e-03 6.18970423e+01]
+Axes [ 94.82527328 125.34279739  99.95996718 169.22596302]
+E edge sample 1 in AF6 and AF7 [7422.4395 7426.887 ]
+Omit E at this visit, keep any independent references
+Visits, strips 66 483
+RMS log12, log13, log14 and real space variance [3.03662088e-03 5.66654305e-03 9.05934465e-03 1.55176898e+02]
+2-angle harmonic amplitudes [1.85264011e-03 6.24404761e-04 4.30677600e-03 6.20529544e+01]
+Axes [ 90.98739033 103.47215966  95.44748103 161.41328038]
+Omit E at this visit in E-only comparison
+Visits, strips 64 462
+RMS log12, log13, log14 and real space variance [3.27943906e-03 6.74159246e-03 1.01062307e-02 1.38437014e+02]
+2-angle harmonic amplitudes [1.54280793e-03 3.61740488e-04 3.63808337e-03 5.14484390e+01]
+Axes [ 92.46536923  98.22118414  95.22985068 157.95567117]
+CDE with amended E q range 0.3 0.5 lower bound 0.05002119564203051
+CDE with amended E q range 0.15 0.3 lower bound 0.025059132448872097
+CDE with amended E q range 0.12 0.15 lower bound 0.02002753796705304
+CD alone q range 0.3 0.5 lower bound 0.050027573550070446
+CD alone q range 0.15 0.3 lower bound 0.025006699204258395
+CD alone q range 0.12 0.15 lower bound 0.02000023042079438
+E without atypical visit q range 0.3 0.5 lower bound 0.05006285955883772
+E without atypical visit q range 0.15 0.3 lower bound 0.02500680340946841
+E without atypical visit q range 0.12 0.15 lower bound 0.020010658270503648

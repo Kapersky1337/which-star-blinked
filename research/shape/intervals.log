@@ -1,0 +1,14 @@
+N and observed RMS for modes 2, 3, 4 66 [0.00333343 0.00568507 0.00957361]
+Modes [3, 2] q 0.3 0.5 RMS above 0.05 boxes 558 lowest bound 0.05002119564203046
+Modes [3, 2, 4] q 0.3 0.5 RMS above 0.075 boxes 651 lowest bound 0.07500660584990684
+Modes [3, 2] q 0.15 0.3 RMS above 0.025 boxes 3051 lowest bound 0.0250591324488721
+Modes [3, 2] q 0.12 0.15 RMS above 0.02 boxes 2007 lowest bound 0.020027537967053047
+Modes [3, 2, 4] q 0.15 0.3 RMS above 0.035 boxes 3900 lowest bound 0.03500880544692973
+Modes [3, 2, 4] q 0.12 0.15 RMS above 0.025 boxes 2235 lowest bound 0.025003232753361953
+N and observed RMS for modes 2, 3, 4 65 [0.00327929 0.0062687  0.01005412]
+Modes [3, 2] q 0.3 0.5 RMS above 0.05 boxes 537 lowest bound 0.05011189208771737
+Modes [3, 2, 4] q 0.3 0.5 RMS above 0.075 boxes 636 lowest bound 0.07514964847913565
+Modes [3, 2] q 0.15 0.3 RMS above 0.025 boxes 3024 lowest bound 0.025009912860456295
+Modes [3, 2] q 0.12 0.15 RMS above 0.02 boxes 1983 lowest bound 0.020023924465531678
+Modes [3, 2, 4] q 0.15 0.3 RMS above 0.035 boxes 3804 lowest bound 0.0350020602353722
+Modes [3, 2, 4] q 0.12 0.15 RMS above 0.025 boxes 2097 lowest bound 0.02500423365316142
