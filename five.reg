@@ -1,0 +1,8 @@
+# Region file format: DS9 version 4.1
+# ICRS at Gaia DR3 reference epoch. Identification markers only.
+icrs
+circle(92.03011652,0.70344011,4") # color=yellow text={A TIC 232274475 candidate}
+circle(92.03571669,0.71042711,4") # color=red text={B TIC 232274485 bright neighbor}
+circle(92.01692360,0.69359509,4") # color=green text={C Comparison 1}
+circle(92.05680707,0.69565918,4") # color=green text={D Comparison 2}
+circle(92.00816954,0.71613288,4") # color=cyan text={E Sky check}
