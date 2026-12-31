@@ -1,0 +1,56 @@
+{
+  "dr20-allspec.csv": {
+    "url": "https://skyserver.sdss.org/dr20/SkyServerWS/SearchTools/SqlSearch?cmd=SELECT+TOP+100+sdss_id%2Cra%2Cdec%2Cinstrument%2Cmjd%2Csas_url+FROM+allspec+WHERE+RA+BETWEEN+92.01311652485442+AND+92.04711652485442+AND+DEC+BETWEEN+0.686440109781399+AND+0.720440109781399&format=csv",
+    "at": "2026-12-31T17:11:53.555314+00:00",
+    "size": 951,
+    "sha256": "d848eb03e74d6d8b2860a8c541413597c419bbc3b8f48d160674f54d600a8e4f",
+    "rows_sha256": "686b58185969746840a90c43d0eff878c65145fa75affb0f03781b3136f46347"
+  },
+  "dr20-apogee_drp_allvisit.csv": {
+    "url": "https://skyserver.sdss.org/dr20/SkyServerWS/SearchTools/SqlSearch?cmd=SELECT+TOP+100+%2A+FROM+apogee_drp_allvisit+WHERE+RA+BETWEEN+92.01311652485442+AND+92.04711652485442+AND+DEC+BETWEEN+0.686440109781399+AND+0.720440109781399&format=csv",
+    "at": "2026-12-31T17:12:08.834488+00:00",
+    "size": 2018,
+    "sha256": "2223bd3757fa6cd925b840c970a2115174e2bf089db7d308513acbefd9f85898",
+    "rows_sha256": "7f82605e0c50878a1a116887ca1a42c571291c3eababe491f080663da998e575"
+  },
+  "dr20-sdss-B.csv": {
+    "url": "https://skyserver.sdss.org/dr20/SkyServerWS/SearchTools/SqlSearch?cmd=SELECT+sdss_id%2Cgaia_dr3_source_id%2Ctic_v8_id%2Cn_boss_visits%2Cn_apogee_visits%2Cmjd%2Cfiber%2Cexptime%2Cinput_ra%2Cinput_dec%2Cvalid%2Cassigned%2Con_target%2Csnr%2Cspectrum_flags%2Cv_rad%2Cv_rel%2Ce_v_rel%2Cbc%2Cn_components%2Cdoppler_flags+FROM+mwm_apogee_allvisit+WHERE+sdss_id%3D74943511&format=csv",
+    "at": "2026-12-31T17:12:37.935259+00:00",
+    "size": 476,
+    "sha256": "fee9c1aa08c3b034223eb90a8de4c0f9514128696d20c3060f5ab22a25cfea6a",
+    "rows_sha256": "729c87dadb400904952eafe90c7847e399d9ec1663e2864b7acd5eb2269a96e0"
+  },
+  "dr20-assignment-status.csv": {
+    "url": "https://skyserver.sdss.org/dr20/SkyServerWS/SearchTools/SqlSearch?cmd=SELECT+mjd%2Cplate%2Cfps%2Cvalid%2Cassigned%2Con_target%2CCOUNT%28%2A%29+AS+listed+FROM+mwm_apogee_allvisit+WHERE+%28mjd%3D59264+AND+plate%3D%2715227%27%29+OR+%28mjd%3D59974+AND+plate%3D%278493%27%29+GROUP+BY+mjd%2Cplate%2Cfps%2Cvalid%2Cassigned%2Con_target&format=csv",
+    "at": "2026-12-31T17:13:22.808954+00:00",
+    "size": 109,
+    "sha256": "5f721ac53e9566df5c8556677d6395ae83ff4068af7d110c95f14ce69bce85e8",
+    "rows_sha256": "37ef1acdf7c0683d16f63ec6270e5bc8b334517e66b7ddd494743d4a00f0a38f"
+  },
+  "dr20-drp-star.csv": {
+    "url": "https://skyserver.sdss.org/dr20/SkyServerWS/SearchTools/SqlSearch?cmd=SELECT+TOP+10+%2A+FROM+apogee_drp_allstar+WHERE+RA+BETWEEN+92.01311652485442+AND+92.04711652485442+AND+DEC+BETWEEN+0.686440109781399+AND+0.720440109781399&format=csv",
+    "at": "2026-12-31T17:12:40.391217+00:00",
+    "size": 1547,
+    "sha256": "b101261f32d1136bf185921922d9d02895deb3180d8377c54109ae432a38d5a2",
+    "rows_sha256": "c5b4cff5dcff3a758f0eb018e3d96e7f2ba6efd5faeb47aa0b93d1e3b9e062c3"
+  },
+  "dr20-sdss-B-by-tic.csv": {
+    "url": "https://skyserver.sdss.org/dr20/SkyServerWS/SearchTools/SqlSearch?cmd=SELECT+sdss_id%2Ctic_v8_id%2Cmjd%2Cfiber%2Cplate%2Cfps%2Csnr%2Cspectrum_flags%2Cassigned%2Cvalid%2Con_target%2Cv_rad%2Cdoppler_flags+FROM+mwm_apogee_allvisit+WHERE+tic_v8_id+IN+%28232274475%2C232274485%29&format=csv",
+    "at": "2026-12-31T17:13:27.437991+00:00",
+    "size": 240,
+    "sha256": "3569f5a77a027235ea9e647f8b5dbc2c4eca61a9bf291a2c6f6d764bc2fc5bb5",
+    "rows_sha256": "77f58e603ecfbac745ffd663e5bdc840617ce71541803096cd6bfa6bb9c1077b"
+  },
+  "apVisit-1.3-apo25m-15227-59264-145.fits": {
+    "url": "https://data.sdss.org/sas/dr19/spectro/apogee/redux/1.3/visit/apo25m/GG_084/15227/59264/apVisit-1.3-apo25m-15227-59264-145.fits",
+    "at": "2026-12-31T17:12:28.605737+00:00",
+    "size": 282240,
+    "sha256": "f94d5ce02a42433195d77c6f72955029fe6ef37833d48aed5236852a5cc1cd28"
+  },
+  "apVisit-1.3-apo25m-8493-59974-218.fits": {
+    "url": "https://data.sdss.org/sas/dr19/spectro/apogee/redux/1.3/visit/apo25m/103451/8493/59974/apVisit-1.3-apo25m-8493-59974-218.fits",
+    "at": "2026-12-31T17:12:32.984677+00:00",
+    "size": 498240,
+    "sha256": "91fe09528bbff103cedb04f4e85fbf7f9393c81d65a574643598158e4370ecc4"
+  }
+}

@@ -1,0 +1,5 @@
+sector,product,file,bytes,sha256,url
+6,TESS-SPOC,232274485-6-TESS-SPOC.fits,135360,1c30bec8587be8d3f632048dca6e6c633093f7523638d22c3b67e3da1ef8c947,https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:HLSP/tess-spoc/s0006/target/0000/0002/3227/4485/hlsp_tess-spoc_tess_phot_0000000232274485-s0006_tess_v1_lc.fits
+6,tp,232274485-6-tp.fits,2597760,6ee243941bd939ab1c1c035f3ceb32daef0e1fed851d7d297e74e9940b6b2108,https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:HLSP/tess-spoc/s0006/target/0000/0002/3227/4485/hlsp_tess-spoc_tess_phot_0000000232274485-s0006_tess_v1_tp.fits
+33,TESS-SPOC,232274485-33-TESS-SPOC.fits,403200,c344911cc30e6775da1cd2628fdf066cac0fb4b805cbe08c19b3cfa675be1d17,https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:HLSP/tess-spoc/s0033/target/0000/0002/3227/4485/hlsp_tess-spoc_tess_phot_0000000232274485-s0033_tess_v1_lc.fits
+33,tp,232274485-33-tp.fits,9146880,11d358afc78174aea0c2c3cfbca7224194645f8c0b0b0886aabdf8446176c3df,https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:HLSP/tess-spoc/s0033/target/0000/0002/3227/4485/hlsp_tess-spoc_tess_phot_0000000232274485-s0033_tess_v1_tp.fits

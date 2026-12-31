@@ -1,0 +1,7 @@
+chip_index,grid,overlap_pixels,correlation,observed_2023_minus_2021_kms,delta_bc_kms,corrected_2023_minus_2021_kms
+0,early_grid,1659,0.8098,-5.42,6.671014,1.251
+0,late_grid,3296,0.8057,-6.74,6.671014,-0.069
+1,early_grid,1080,0.9424,-6.72,6.671014,-0.049
+1,late_grid,2152,0.8994,-7.12,6.671014,-0.449
+2,early_grid,1665,0.9249,-6.72,6.671014,-0.049
+2,late_grid,3354,0.9211,-6.52,6.671014,0.151

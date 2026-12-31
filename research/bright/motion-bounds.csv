@@ -1,0 +1,9 @@
+model,omit_one_date,relative_span_kms,component_span_q01_kms,min_error_q01_kms
+timing counterexample,0,141.34625,12.84966,4.37054
+timing counterexample,1,135.45687,12.31426,4.10284
+shape family minimum,0,128.44465,11.67679,3.7841
+shape family minimum,1,114.53316,10.41211,3.15176
+edge-on grid minimum,0,125.2864,11.38967,3.64055
+edge-on grid minimum,1,113.10959,10.28269,3.08706
+edge-on conservative floor,0,124.33475,11.30316,3.59729
+edge-on conservative floor,1,112.15794,10.19618,3.0438
