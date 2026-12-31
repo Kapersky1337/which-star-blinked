@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="referrer" content="no-referrer">
+<title>The dip that didn’t happen | Zeel Patel, a researcher</title>
+<meta name="description" content="A ten-day clock predicts an extra eclipse. Three December nights in the same TESS pixels put that idea to a test.">
+<style>__STYLE__</style></head>
+<body class="bg-[#f6f5ef] text-[#142f32] antialiased" style="font-family:DM,system-ui,sans-serif">
+<header class="max-w-5xl mx-auto px-5 sm:px-10 py-6 flex flex-wrap gap-3 justify-between items-center text-sm font-semibold"><a class="underline underline-offset-4" href="index.html">← Which star blinked?</a><span>31 December 2026 · Unreviewed</span></header>
+<main><article class="max-w-5xl mx-auto px-5 sm:px-10">
+<div class="border-t border-[#153538]/25 pt-8 sm:pt-14">
+<p class="text-sm tracking-widest uppercase font-semibold text-[#0a675a]">TIC 232274475 &nbsp; / &nbsp; TESS 111</p>
+<h1 class="text-5xl sm:text-[5.75rem] tracking-[-.045em] leading-[1.02] mt-4" style="font-family:IS,Georgia,serif">The dip that didn’t happen.</h1>
+<p class="max-w-[44rem] text-xl sm:text-2xl mt-6 leading-snug">A patch of sky faded on December 14. If it did that every ten days, the same pixels should have dimmed on December 4. The telescope was watching.</p>
+<p class="mt-4 text-base">Zeel Patel, a researcher</p>
+</div>
+<section class="bg-[#0c3035] text-[#eef8f5] rounded-2xl mt-8 px-4 py-6 sm:p-9">
+<div class="flex justify-between flex-wrap gap-4 items-start"><div><h2 class="font-semibold text-xl tracking-tight">Three nights, one patch of sky</h2>
+<p class="mt-2 text-sm text-[#c2dedb]">Each mark averages 30 minutes. A larger loss means a fainter star.</p></div>
+<label class="inline-flex items-center gap-2 text-sm p-2 border border-white/30 rounded-lg cursor-pointer"><input type="checkbox" id="simple" class="size-4 accent-[#cdf58c]">Use a simple aperture</label></div>
+<div id="observations" class="mt-6 space-y-5"></div>
+<div class="border-t border-white/20 pt-4 mt-5"><p class="text-sm text-[#c2dedb]" id="detail"></p><p class="text-sm mt-2 text-[#c2dedb]">The shaded interval spans ±2.03 hours. Numbers give the mean loss inside it in electrons per second. Charts show eight hours on either side. All times are relative to a prediction.</p></div>
+</section>
+<section class="max-w-[42rem] mx-auto my-12 space-y-5 leading-relaxed text-[1.08rem]">
+<h2 class="text-3xl font-semibold tracking-tight">Why December 4 matters</h2>
+<p>The working period is 20.15665 days. Halve it and a copy of the deep dip should land on December 4. TESS returned 61 usable measurements inside that window. One fell within a minute of the predicted centre. There was no comparable drop.</p>
+<p>Moving the window by as much as an hour either way gave the same answer. This argues against a deep eclipse that repeats unchanged every 10.07833 days. A different depth, an irregular clock or more than one source could still complicate the story. The corresponding test for the shallow dip had no usable coverage.</p>
+<p>Just over three hours before the December 14 prediction, one fit made the star look much brighter. Allowing the bright neighbour’s image to shift and broaden weakened that excursion. The deep dip remained. Try the aperture switch above to count light in a square instead.</p>
+</section>
+<section class="bg-white rounded-2xl p-5 sm:p-9 border border-[#153538]/15">
+<p class="text-xs font-semibold tracking-widest uppercase text-[#0a675a]">A second test &nbsp; / &nbsp; Seven measured times</p>
+<h2 class="mt-3 font-semibold text-3xl tracking-tight">Could there be two clocks?</h2>
+<p class="mt-3 max-w-[40rem]">Give the deep and shallow dips different periods. The plot shows how far the worst prediction misses an observed time, even after fitting the starting dates and the common part of the periods.</p>
+<div class="grid grid-cols-2 gap-4 mt-6 tabular-nums"><div><p class="text-sm text-[#40595e]">Deep minus shallow</p><output class="text-2xl sm:text-4xl font-semibold" for="delta" id="difference"></output></div><div><p class="text-sm text-[#40595e]">Worst miss</p><output class="text-2xl sm:text-4xl text-[#0a675a] font-semibold" for="delta" id="residual"></output></div></div>
+<div id="profile" class="mt-3"></div>
+<label class="text-sm block font-medium" for="delta">Period difference in seconds</label>
+<input id="delta" class="w-full h-10 accent-[#00655d] cursor-pointer" type="range" min="-25" max="25" step="0.25" value="10">
+<div class="flex flex-wrap gap-3 mt-2"><button type="button" class="px-4 py-2 rounded-lg border border-slate-300 font-semibold cursor-pointer hover:bg-[#e2f3e9]" data-value="0">One period</button><button type="button" class="px-4 py-2 rounded-lg border border-slate-300 font-semibold cursor-pointer hover:bg-[#e2f3e9]" data-value="10">Ten seconds apart</button></div>
+<label class="flex items-start gap-2 mt-5 cursor-pointer text-sm"><input id="omit" type="checkbox" class="mt-0.5 size-4 accent-[#00655d]">Leave out the earliest shallow event, sampled every 30 minutes</label>
+<p class="mt-6 max-w-[42rem]">With all seven times, one shared period fits within 3.79 minutes. Two periods ten seconds apart fit within 6.68 minutes. Those are the tolerances each example needs. They don’t tell us the measurement errors or the odds of either explanation.</p>
+<p class="mt-4 text-sm text-[#40595e]">The seven times come from four TESS sectors. The fit covers all 48 ways we measured the last two times. Those are alternative analyses of the same images. Different measurements of December 14 alone set a floor of 3.79 minutes. The cycle numbers stay fixed.</p>
+</section>
+<section class="max-w-[42rem] mx-auto my-12 space-y-5 leading-relaxed text-[1.08rem]">
+<h2 class="text-3xl font-semibold tracking-tight">The next test is in the sky.</h2>
+<p>If both dips come from one binary seen edge-on, their short spacing implies a very elongated orbit. The same model predicts that two sets of stellar lines should move in opposite directions. Measuring both would be a much stronger test than a change in brightness alone.</p>
+<p>Ground observations are planned around January 1 and 3. Even a clean dip would locate the missing light only to the resolution of the instrument. A closer unresolved source remains possible.</p>
+<nav class="flex flex-wrap gap-x-6 gap-y-3 underline underline-offset-4 text-[#0a675a] font-semibold"><a href="__REPO__/research/half">Data and replay</a><a href="december.html">Inspect the pixels</a><a href="__FIXED__">January test plan</a><a href="__REPO__/research/spectra">Velocity forecasts</a></nav>
+</section></article></main>
+<footer class="max-w-5xl mx-auto border-t border-[#153538]/25 px-5 sm:px-10 py-8 text-sm leading-relaxed text-[#40595e]">The two stars appear in <a class="underline" href="https://doi.org/10.3847/1538-4365/ade2d8/data1">Kostov et al.’s screening list</a>. This retrospective analysis uses NASA TESS images from <a class="underline" href="https://mast.stsci.edu/tesscut/">MAST</a> and <a class="underline" href="https://archive.stsci.edu/hlsp/qlp">MIT Quick-Look Pipeline</a> light curves. Analysis, software and writing used AI assistance. No claim of discovery priority.</footer>
+<script type="application/json" id="numbers">__DATA__</script><script>__SCRIPT__</script></body></html>

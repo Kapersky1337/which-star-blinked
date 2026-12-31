@@ -6,6 +6,10 @@
 
 One faint star lost about a third of its red light in a Palomar exposure. Three red dips in the neighborhood of TIC 232274485 localize near **TIC 232274475**, a much fainter star 32 arcseconds southwest. The aim is to test whether the same star fades again at a predicted time. The suggested pairing of two dips in a possible eccentric binary remains unconfirmed.
 
+## The dip that didn’t happen · December 31, 2026
+
+[Try the December 4 test](https://kapersky1337.github.io/which-star-blinked/half.html). An unchanged deep eclipse every 10.078 days should have left another dip. TESS took 61 usable measurements in that interval. Compare the three dates and see why two different periods could still fit the [seven measured times](research/half/).
+
 ## January test plan · December 31, 2026
 
 [Read the prediction and decision rules](research/january/) before the January observations. One same-camera comparison is the primary test. A failed control, a brightening and a flat comparison each have their own outcome. The [measurement code](research/january/reduce.py) and [counterexample](research/january/counterexample.json) are available now. No January results are included here.
