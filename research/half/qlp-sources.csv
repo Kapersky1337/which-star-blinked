@@ -1,0 +1,4 @@
+sector,cycle,flux_column,sha256,url
+6,0,KSPSAP_FLUX,9e1416bae0473eee72bbca4bf5057685a469b1a75fee6caf79ee69cbb6356daf,https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:HLSP/qlp/s0006/0000/0002/3227/4485/hlsp_qlp_tess_ffi_s0006-0000000232274485_tess_v01_llc.fits
+33,36,KSPSAP_FLUX,494e15851a3039eaa0c23892403c6a4cfa3ba61823d4b14ef1529b28a75ddf69,https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:HLSP/qlp/s0033/0000/0002/3227/4485/hlsp_qlp_tess_ffi_s0033-0000000232274485_tess_v01_llc.fits
+87,109,DET_FLUX,ef86b6ee0eda4c01f2240258ab42f876d1d6f9f780465637d5fd346d364bea08,https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:HLSP/qlp/s0087/0000/0002/3227/4485/hlsp_qlp_tess_ffi_s0087-0000000232274485_tess_v01_llc.fits
