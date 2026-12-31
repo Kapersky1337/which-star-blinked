@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>How bright could the pair be? | Zeel Patel, a researcher</title>
+<meta name="description" content="Two small dips in TESS light put a limit on how much light an eclipsing pair could supply. Change the assumptions and inspect the result.">
+<style>__STYLE__</style>
+</head>
+<body class="bg-[#f6f5ef] text-[#142f32] antialiased [font-family:DM,system-ui,sans-serif]">
+<header class="max-w-5xl mx-auto px-5 sm:px-10 py-5 sm:py-6 flex flex-wrap gap-2 justify-between items-center text-[13px] sm:text-sm font-semibold">
+<a class="underline underline-offset-4" href="index.html">← Which star blinked?</a><span>31 Dec 2026 · Unreviewed</span>
+</header>
+<main class="max-w-5xl mx-auto px-5 sm:px-10">
+<article>
+<div class="border-t border-[#153538]/25 pt-7 sm:pt-12">
+<p class="text-xs tracking-[.14em] font-semibold text-[#0a675a]">NASA TESS &nbsp; / &nbsp; SECTORS 6 &amp; 33</p>
+<h1 class="mt-3 [font-family:IS,Georgia,serif] text-[clamp(3.125rem,8.3vw,5.75rem)] text-balance tracking-[-.045em] leading-[.99]">How bright could the pair be?</h1>
+<p class="max-w-[43rem] text-lg sm:text-[1.4rem] mt-5 leading-snug">TESS saw two small dips in the same patch of sky. Suppose two stars took turns blocking each other. We tested 24 ways they could overlap.</p>
+<p class="mt-3 text-[15px]">Zeel Patel, a researcher</p>
+</div>
+<noscript><p class="p-5 mt-4 bg-white">This calculator needs JavaScript. <a class="underline" href="__REPO__/bright/light">Read the full results and assumptions.</a></p></noscript>
+<section aria-label="Try the light budget" class="mt-7 sm:mt-9 bg-[#0c3035] text-[#eef8f5] rounded-2xl overflow-hidden">
+<div class="grid md:grid-cols-[1fr_1.03fr]">
+<div class="p-5 sm:p-8 md:pr-9 bg-radial-[at_72%_12%] from-[#16494a] to-[#0c3035] to-85%">
+<p class="font-semibold text-sm">The pair’s share of the light</p>
+<div class="flex items-center gap-2 justify-between mt-1">
+<div><p class="text-[#c2dedb] text-sm">At most</p>
+<output id="answer" for="limit s6 s33 t0 t10 t30" class="block text-[clamp(3.4rem,14vw,5rem)] tracking-[-.065em] text-[#cdf58c] leading-none font-medium tabular-nums"></output></div>
+<div id="eclipses" aria-hidden="true" class="w-[38%] max-w-36 shrink-0"></div></div>
+<div class="mt-5 space-y-4">
+<div><div class="flex justify-between items-center text-sm gap-3"><p>Pair limit</p><span id="pair" class="text-[#cdf58c] font-semibold tabular-nums"></span></div>
+<div class="mt-1.5 rounded-sm h-3 bg-white/10 overflow-hidden"><div id="pair-bar" class="h-full bg-[#cdf58c]"></div></div></div>
+<div><div class="flex justify-between items-center text-sm gap-3"><p>Estimate at star B’s position</p><span id="position" class="text-[#a7e2df] font-semibold tabular-nums"></span></div>
+<div class="mt-1.5 rounded-sm h-3 bg-white/10 overflow-hidden"><div id="position-bar" class="h-full bg-[#a7e2df]"></div></div></div>
+</div>
+<p class="text-[#c2dedb] mt-4 text-sm leading-relaxed">Both bars use all the light in the TESS aperture as 100%. They can overlap. A faint pair could share B’s position.</p>
+</div>
+<div class="px-5 pb-6 sm:px-8 md:py-8 md:px-0 md:pr-8">
+<form id="controls" class="flex flex-col justify-center gap-4 sm:gap-5 md:pl-8 border-t md:border-l md:border-t-0 pt-5 md:pt-0 border-white/20 h-full">
+<div><div class="flex gap-4 items-center justify-between"><label for="limit" class="font-semibold text-[15px]">Assumed loss ceiling per dip</label>
+<span class="tabular-nums font-semibold text-[#cdf58c] text-xl" id="cap"></span></div>
+<input class="block h-10 w-full cursor-pointer accent-[#cdf58c] focus-visible:outline-2 focus-visible:outline-offset-2" type="range" name="limit" id="limit" min="55" max="300" step="5" value="100" aria-describedby="measured">
+<p id="measured" class="text-sm text-[#c2dedb] leading-snug"></p></div>
+<fieldset><legend class="font-semibold text-[15px]">Timing allowance per eclipse</legend>
+<div class="grid grid-cols-3 gap-1.5 mt-2 text-sm text-center font-medium tabular-nums">
+<label><input id="t0" class="peer sr-only" name="minutes" value="0" type="radio"><span class="block rounded-lg border border-white/30 py-3 cursor-pointer hover:bg-white/10 peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-checked:bg-[#cdf58c] peer-checked:text-[#0c3035]">None</span></label>
+<label><input id="t10" class="peer sr-only" name="minutes" value="10" type="radio"><span class="block rounded-lg border border-white/30 py-3 cursor-pointer hover:bg-white/10 peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-checked:bg-[#cdf58c] peer-checked:text-[#0c3035]">±10 min</span></label>
+<label><input id="t30" class="peer sr-only" name="minutes" value="30" type="radio" checked><span class="block rounded-lg border border-white/30 py-3 cursor-pointer hover:bg-white/10 peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-checked:bg-[#cdf58c] peer-checked:text-[#0c3035]">±30 min</span></label>
+</div></fieldset>
+<fieldset><legend class="font-semibold text-[15px]">TESS observing run</legend>
+<div class="grid grid-cols-2 gap-1.5 mt-2 text-sm text-center font-medium tabular-nums">
+<label><input id="s6" class="peer sr-only" name="sector" value="6" type="radio" checked><span class="block rounded-lg border border-white/30 py-3 cursor-pointer hover:bg-white/10 peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-checked:bg-[#cdf58c] peer-checked:text-[#0c3035]">Sector 6</span></label>
+<label><input id="s33" class="peer sr-only" name="sector" value="33" type="radio"><span class="block rounded-lg border border-white/30 py-3 cursor-pointer hover:bg-white/10 peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-checked:bg-[#cdf58c] peer-checked:text-[#0c3035]">Sector 33</span></label>
+</div></fieldset>
+<div class="flex justify-between items-center gap-2 text-sm text-[#c2dedb]"><span id="cadence"></span><button class="cursor-pointer underline underline-offset-4 text-white py-1.5" id="reset-defaults" type="button">Reset</button></div>
+</form></div></div>
+<p class="text-[#d6e8e5] px-5 sm:px-8 py-4 border-t border-white/15 text-sm leading-relaxed"><span id="brief" class="md:hidden font-semibold text-[#cdf58c]"></span>The limit depends on the 24 shapes and your settings. It cannot tell us which star dimmed.</p>
+</section>
+
+<section class="mx-auto max-w-[43rem] my-9 sm:my-12 space-y-4 text-[1.05rem] leading-relaxed">
+<h2 class="font-semibold text-[1.8rem] tracking-tight leading-tight">Why two dips matter</h2>
+<p>The fainter star could disappear behind its companion with little change in total light. When the stars trade places, the second dip limits the brighter star’s contribution too.</p>
+<p id="reverse"></p>
+<p>TESS estimates that about 97% of this light comes from the position of B, the bright neighbour. A pair supplying most of B’s light is hard to reconcile with both dips under these assumptions. <strong>Neither dip gives a separate measurement of faint star A.</strong></p>
+</section>
+
+<section class="rounded-2xl border border-[#153538]/15 bg-white p-5 sm:p-8">
+<p class="text-xs font-semibold tracking-[.13em] text-[#0a675a] uppercase">The highest limit across the 24 shapes</p>
+<h2 class="font-semibold text-[1.65rem] sm:text-3xl tracking-tight leading-tight mt-2">How much has to be hidden?</h2>
+<p class="mt-3 max-w-[41rem]">The drawings show the smallest overlap guaranteed in this case. Hatching marks the hidden area. The centre can be brighter than the edge, so the light lost depends on which part is covered.</p>
+<div class="grid grid-cols-2 text-center gap-4 sm:gap-8 mt-5">
+<div><h3 class="font-semibold">Shallow dip</h3><div id="shallow-sky"></div><p class="text-sm mt-2" id="shallow-loss"></p></div>
+<div><h3 class="font-semibold">Deep dip</h3><div id="deep-sky"></div><p class="text-sm mt-2" id="deep-loss"></p></div>
+</div>
+<div id="sum" class="mt-5 border-y py-4 border-[#153538]/15 text-center font-medium text-[1.04rem] sm:text-lg text-[#0a675a]"></div>
+<details class="mt-1"><summary class="pt-4 cursor-pointer font-semibold">What the calculation assumes</summary>
+<div class="space-y-3 leading-relaxed mt-3">
+<p>Divide the largest allowed loss of total light by the smallest fraction of the star behind that must be blocked. Do it again for the other star, then add their limits. We try both orders for unequal stars, giving 40 assignments across 24 related fits. The display takes the largest combined result.</p>
+<p>Each dip uses the good sample nearest the predicted centre and a local baseline on both sides. Timing freedom extends beyond the full sample duration. The two samples need not be at minimum light. The controls have no statistical confidence attached.</p>
+<p>The same opaque, circular stars must alternate behind one another. We assume steady brightness outside eclipse, a linear detector and radially symmetric stars that grow no brighter toward the edge. Central intensity may reach twice the disc average. Other shapes, spots, different sources or a faulty baseline could change the result.</p>
+<p>The drawings are geometric bounds. The measured losses concern the whole aperture. The estimated share at B’s position comes from the TESS crowding model and plays no part in the calculation.</p>
+<a class="inline-block underline underline-offset-4 text-[#0a675a] font-semibold" href="__REPO__/bright/light">Derivation and numerical checks</a>
+</div></details>
+</section>
+
+<section class="mx-auto max-w-[43rem] my-10 sm:my-12 space-y-4 text-[1.05rem] leading-relaxed">
+<h2 class="font-semibold text-[1.8rem] tracking-tight leading-tight">What did the bright neighbour do?</h2>
+<p id="spectra"></p><p id="gaia"></p>
+<p>Could the bright star be racing around an orbit while looking almost still on those dates? We built <a href="__REPO__/bright/PHASES.md" class="underline">an orbit that fools the two infrared visits</a>. Its motion would have been much harder to hide across the Gaia visits.</p>
+<p>These checks follow B’s dominant spectral lines. If several stars’ lines blend, their shifts can cancel. Then the observed range cannot limit either star’s orbital speed on its own.</p>
+<nav class="flex flex-wrap gap-x-5 gap-y-3 underline underline-offset-4 text-[#0a675a] font-semibold text-[15px]">
+<a href="__REPO__/bright/light">Light budget</a><a href="research/bright/light/observations.csv">TESS measurements</a><a href="__REPO__/bright/visits">Infrared spectra</a><a href="research/bright/motion-samples.csv">Gaia visits</a><a href="__REPO__/bright/MOTION.md">Velocity test</a><a href="half.html">The missing dip</a></nav>
+</section>
+</article>
+</main>
+<footer class="max-w-5xl mx-auto border-t border-[#153538]/25 px-5 sm:px-10 py-7 text-sm leading-relaxed text-[#40595e]">
+<p>Bright neighbour B is TIC 232274485. Faint target A is TIC 232274475. This retrospective check uses <a class="underline" href="https://archive.stsci.edu/hlsp/tess-spoc">NASA TESS-SPOC via MAST</a>, <a class="underline" href="https://www.sdss.org/collaboration/citing-sdss/">SDSS-V APOGEE</a> and <a class="underline" href="https://www.cosmos.esa.int/web/gaia/dr4">ESA Gaia DR4 and DPAC</a>. Computational assistance supported analysis and verification.</p>
+</footer>
+<script type="application/json" id="numbers">__DATA__</script><script>__SCRIPT__</script>
+</body>
+</html>
