@@ -1,0 +1,10 @@
+{
+  "fixture": "Simulated unresolved source only. No real companion is asserted.",
+  "A_intrinsic_loss_percent": 0,
+  "companion_offset_arcsec": 0.3,
+  "without_companion_apparent_loss_percent": -0.635,
+  "with_companion_apparent_loss_percent": 29.274,
+  "largest_A_centroid_residual_arcsec": 0.109,
+  "screen": "FAINTER",
+  "meaning": "The A aperture varies relative to the field. These data alone cannot identify which unresolved light source varied."
+}

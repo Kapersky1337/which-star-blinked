@@ -1,0 +1,163 @@
+{
+  "null": {
+    "seed": 909390,
+    "injected_A_loss_pct": 0,
+    "screen": "NO_CLEAR_CHANGE",
+    "accepted": [
+      6,
+      6
+    ],
+    "rebuilt_A_loss_pct": 0.885,
+    "warnings": []
+  },
+  "null_seeing_shift": {
+    "seed": 224401,
+    "injected_A_loss_pct": 0,
+    "screen": "NO_CLEAR_CHANGE",
+    "accepted": [
+      6,
+      6
+    ],
+    "rebuilt_A_loss_pct": -0.456,
+    "warnings": []
+  },
+  "shallow_positive": {
+    "seed": 203149,
+    "injected_A_loss_pct": 12.0,
+    "screen": "FAINTER",
+    "accepted": [
+      6,
+      6
+    ],
+    "rebuilt_A_loss_pct": 11.798,
+    "warnings": []
+  },
+  "deep_positive": {
+    "seed": 77135,
+    "injected_A_loss_pct": 32.2,
+    "screen": "FAINTER",
+    "accepted": [
+      6,
+      6
+    ],
+    "rebuilt_A_loss_pct": 31.867,
+    "warnings": []
+  },
+  "deep_low_throughput": {
+    "seed": 60187,
+    "injected_A_loss_pct": 23.7,
+    "screen": "FAINTER",
+    "accepted": [
+      6,
+      6
+    ],
+    "rebuilt_A_loss_pct": 23.34,
+    "warnings": []
+  },
+  "brighter": {
+    "seed": 60123,
+    "injected_A_loss_pct": -22.0,
+    "screen": "BRIGHTER",
+    "accepted": [
+      6,
+      6
+    ],
+    "rebuilt_A_loss_pct": -22.113,
+    "warnings": []
+  },
+  "comparison_C": {
+    "seed": 90197,
+    "injected_A_loss_pct": 0,
+    "screen": "REVIEW",
+    "accepted": [
+      6,
+      6
+    ],
+    "rebuilt_A_loss_pct": 11.745,
+    "warnings": [
+      "CD_night_shift",
+      "CE_night_shift"
+    ]
+  },
+  "comparison_D": {
+    "seed": 837885,
+    "injected_A_loss_pct": 28.999999999999996,
+    "screen": "REVIEW",
+    "accepted": [
+      6,
+      6
+    ],
+    "rebuilt_A_loss_pct": 37.632,
+    "warnings": [
+      "CD_night_shift",
+      "DE_night_shift"
+    ]
+  },
+  "comparison_E": {
+    "seed": 765455,
+    "injected_A_loss_pct": 0,
+    "screen": "REVIEW",
+    "accepted": [
+      6,
+      6
+    ],
+    "rebuilt_A_loss_pct": -0.541,
+    "warnings": [
+      "CE_night_shift",
+      "DE_night_shift"
+    ]
+  },
+  "B_only": {
+    "seed": 89229,
+    "injected_A_loss_pct": 0,
+    "screen": "REVIEW",
+    "accepted": [
+      6,
+      6
+    ],
+    "rebuilt_A_loss_pct": 0.728,
+    "warnings": [
+      "B_changed"
+    ]
+  },
+  "centroid": {
+    "seed": 772217,
+    "injected_A_loss_pct": 32.0,
+    "screen": "NO_READOUT",
+    "accepted": [
+      6,
+      0
+    ],
+    "rebuilt_A_loss_pct": null,
+    "warnings": [
+      "fewer_than_four_clean_frames_on_a_night"
+    ]
+  },
+  "bad_pixels": {
+    "seed": 110132,
+    "injected_A_loss_pct": 31.0,
+    "screen": "NO_READOUT",
+    "accepted": [
+      6,
+      0
+    ],
+    "rebuilt_A_loss_pct": null,
+    "warnings": [
+      "fewer_than_four_clean_frames_on_a_night"
+    ]
+  },
+  "broad_A": {
+    "seed": 194129,
+    "injected_A_loss_pct": 30.0,
+    "screen": "NO_READOUT",
+    "accepted": [
+      6,
+      0
+    ],
+    "rebuilt_A_loss_pct": null,
+    "warnings": [
+      "fewer_than_four_clean_frames_on_a_night"
+    ]
+  },
+  "FITS_and_cli": "passed"
+}
